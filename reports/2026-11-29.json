@@ -1,0 +1,25 @@
+{
+ "date": "2026-11-29",
+ "focus": "九合一開票：民進黨縣市長由 5 席增至 10 席並拿下台中，國民黨守住雙北、桃園共 11 席；投票日共機 33 架次擾台",
+ "sections": [
+  {"id": "cyber", "items": [
+   {"severity": "high", "title": "路透獨家：美國空軍旗艦雲端平台 Cloud One 遭駭，網戰司令部介入評估", "url": "https://www.yahoo.com/news/us/articles/exclusive-hackers-breach-us-air-110252874.html", "summary": "路透引述三名知情人士報導，整合微軟、亞馬遜、甲骨文與 Google 雲端服務的空軍 Cloud One 平台遭入侵，消息人士稱駭客利用軟體漏洞觸及平台控制層；受影響系統包括追蹤全球逾 200 處基地彈藥的 TICMS。事件已導致部分應用無法更新、部分管理員權限被撤銷、遷移作業暫停；攻擊者身分、遭利用漏洞與是否竊取資料仍未確認，空軍拒絕評論，目前無公開修補或緩解資訊。", "source": "Reuters（經 Yahoo News 轉載）", "tags": ["US", "GOVERNMENT", "CLOUD", "DATA-BREACH"]},
+   {"severity": "high", "title": "FIFA 證實遭網攻、個人與業務資料外洩，「Handsome Boy Hacking Club」宣稱竊得 12GB 檔案", "url": "https://www.espn.com/soccer/story/_/id/50603612/fifa-cyber-attack", "summary": "FIFA 證實攻擊者取得「有限範圍」的個人與業務資訊，已與執法單位合作；新興勒索集團 HBHC 宣稱取得約 12GB 資料，含身分與移民文件、高層資訊及財務法務紀錄，並於 11/19 起在 X 張貼截圖。據 BBC 與 ESPN 消息來源，入侵手法是冒充 FIFA 員工的社交工程而非突破技術防線；與 FIFA 往來者應提防後續以外洩文件包裝的釣魚與詐騙。", "source": "ESPN", "tags": ["FIFA", "DATA-BREACH", "SOCIAL-ENGINEERING", "RANSOMWARE"]},
+   {"severity": "high", "title": "Wiz：攻擊者濫用 Qubole 對客戶 AWS 的跨帳號信任，竊取 Secrets 與 S3 資料，已停用的舊角色也中招", "url": "https://thehackernews.com/2026/11/hackers-exploit-quboles-trusted-aws.html", "summary": "Wiz 調查指出，攻擊者於 10/14 至 10/26 以 Qubole AWS 帳號（805246085872）承接客戶設定的跨帳號 IAM 角色，讀取 Lambda 環境變數、Secrets Manager 與 SSM 參數（含 AWS 金鑰、Entra ID 與 Okta 憑證），並以 TruffleHog 驗證後下載 S3 物件；多數被濫用角色早已不再使用。曾串接 Qubole 的組織（含已停用者）應立即刪除信任該帳號的 IAM 角色、輪替相關機密，並檢查 10/1 起的 CloudTrail。", "source": "Wiz（經 The Hacker News 轉述）", "tags": ["AWS", "CLOUD", "SUPPLY-CHAIN", "CREDENTIAL-THEFT"]},
+   {"severity": "warning", "title": "後續｜Gentlemen 勒索集團對輝達的外洩倒數 11/28 到期，至今未見樣本，輝達稱自身系統無入侵跡象", "url": "https://cybelangel.com/blog/the-gentlemen-ransomware-attack-methods-and-2026-status/", "summary": "Gentlemen 於 11/18 將輝達列上外洩站並設定 11/28 倒數，但列表未附任何樣本、檔案清單或資料量，追蹤站仍標示為「待定」。輝達表示自身系統無遭入侵跡象、正調查一家合作夥伴，外界推測可能與散熱元件供應商健策（Jentech）有關但未證實；供應鏈廠商應留意以此為誘餌的釣魚郵件。", "source": "CybelAngel", "tags": ["NVIDIA", "RANSOMWARE", "SUPPLY-CHAIN"]}
+  ]},
+  {"id": "taiwan", "items": [
+   {"severity": "warning", "title": "九合一選舉結果：民進黨縣市長由 5 席增至 10 席、翻轉台中，國民黨守住雙北與桃園共 11 席", "url": "https://www.cna.com.tw/news/aipl/202611285005.aspx", "summary": "依中選會初步開票，國民黨拿下 11 席縣市長（較 2022 年少 3 席）、民進黨 10 席、無黨籍高虹安連任新竹市；六都藍綠各 3，台中由民進黨何欣純以約 50.7% 勝出、終結國民黨 8 年執政，台北蔣萬安以 53.72% 連任，新北李四川險勝蘇巧慧。雲林縣差距極小仍待確認，同日併辦的核電公投結果以中選會公告為準；選後結果被視為 2028 大選與兩岸路線的前哨。", "source": "中央社", "tags": ["TAIWAN", "ELECTION", "KMT", "DPP"]},
+   {"severity": "warning", "title": "後續｜國防部：投票日前一天偵獲共機 33 架次、27 架次逾越中線，共艦 8 艘、公務船 4 艘", "url": "https://cna.com.tw/news/aipl/202611280019.aspx", "summary": "國防部 11/28 公布，11/27 上午 6 時至 11/28 上午 6 時偵獲共機 33 架次，其中 27 架次逾越中線並進入北部、中部、西南及東部空域，另有共艦 8 艘、公務船 4 艘，合計 45 機艦船。這是含當日「聯合戰備警巡」在內的全日統計，航跡延伸至東部外海；11/29 當日數字截稿時國防部尚未公布。", "source": "中央社", "tags": ["PLA", "MND", "TAIWAN-STRAIT", "ELECTION"]},
+   {"severity": "info", "title": "賴清德肯定民主程序，國民黨主席鄭麗文承諾全面檢討選情", "url": "https://focustaiwan.tw/politics/202611290002", "summary": "選後賴清德總統肯定台灣民主運作，國民黨主席鄭麗文則承諾對黨的表現進行徹底檢討。民進黨地方版圖倍增、國民黨席次縮水，將影響明年立法院攻防與國防特別預算審議氣氛。", "source": "Focus Taiwan（中央社）", "tags": ["TAIWAN", "ELECTION", "KMT"]}
+  ]},
+  {"id": "geo", "items": [
+   {"severity": "high", "title": "後續｜美軍擊傷試圖突破封鎖的貨輪 Pacific Archer，伊朗海軍稱「突破封鎖行動進行中」", "url": "https://www.deccanherald.com/west-asia/us-disables-ship-trying-to-leave-iran-as-tehran-vows-to-confront-blockade-4234183", "summary": "美軍中央司令部證實，11/26 擊中並癱瘓試圖駛離伊朗、突破美國海上封鎖的貨輪 M/V Pacific Archer；伊朗顧問莫赫貝爾稱「荷姆茲不會重開、也不容封鎖存在」，海軍司令則宣稱港口照常運作。卡達與巴基斯坦持續居中傳話，川普據報正考慮是否授權對伊朗發動新一波攻勢，衝突再升級風險上升。", "source": "Deccan Herald", "tags": ["IRAN", "HORMUZ", "US-IRAN", "MIDDLE-EAST"]},
+   {"severity": "warning", "title": "美國 AI 晶片新出口管制上路：新加坡急與企業溝通確保算力，馬來西亞要求資料中心遵守", "url": "https://n.yam.com/Article/20261128995342", "summary": "美國 11/19 起要求輸往新加坡、馬來西亞、印尼、泰國與巴西的先進 AI 晶片須取得許可，並擴及可能為中國企業提供算力的全球資料中心。新加坡表示將影響部分高階晶片轉運、正與美方及企業溝通；馬來西亞則要求當地資料中心業者遵守美方規定，否則停止營運。", "source": "蕃新聞", "tags": ["SEMICONDUCTOR", "US-CHINA", "AI", "SINGAPORE"]}
+  ]},
+  {"id": "eco", "items": [
+   {"severity": "warning", "title": "OPEC+ 今日開會定 2027 年配額，布蘭特原油 11/27 收 95.44 美元、週漲 3.1% 終結三連跌", "url": "https://energynow.com/2026/11/oil-prices-fall-friday-as-markets-await-opec-decision-brent-posts-first-weekly-gain-in-november-wti-extends-losing-streak/", "summary": "布蘭特 1 月合約 11/27 跌 1.13 美元（約 1.2%）收 95.44 美元，但週線上漲 3.1%，盤中高見 98.06 美元；WTI 收 83.08 美元。路透引述消息人士稱 OPEC+ 原則同意 2027 年首季維持產量不變，11/29 部長會議為正式決定；感恩節週成交清淡，數字為 WebSearch 取得之近似值。", "source": "EnergyNow", "tags": ["BRENT", "OPEC", "OIL", "HORMUZ"]},
+   {"severity": "info", "title": "後續｜美股黑色星期五收盤確認：標普 500 收 7,297.49 點漲 1.60%，那指收 24,129.50 點漲 2.31%", "url": "https://jbiznews.com/u-s-stocks-close-sharply-higher-in-shortened-black-friday-session-and-post-big-weekly-gains-dow-jones-industrial-average-up-1-18-sp-500-up-1-60-nasdaq-composite-up-2-31/", "summary": "11/27 提早收盤的交易日，標普 500 漲 114.71 點收 7,297.49 點，那斯達克漲 543.70 點收 24,129.50 點，道瓊漲 591.99 點收 50,774.94 點，11 大類股全數上漲。那指仍較 10/6 高點低約 12.6%；台股 11/27 收 39,308.08 點、新台幣收 32.935 元，週一將迎來選後首個交易日（數字為 WebSearch 取得之近似值）。", "source": "JBizNews", "tags": ["SP500", "NASDAQ", "STOCK-MARKET", "TAIEX"]}
+  ]}
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-08",
+ "focus": "微軟 Exchange OWA 零時差漏洞 CVE-2026-145693 遭在野利用且尚無正式修補，地端 Exchange 管理者須立即確認緊急緩解已生效",
+ "sections": [
+  {"id": "cyber", "items": [
+   {"severity": "critical", "title": "微軟 Exchange OWA 零時差漏洞 CVE-2026-145693 遭在野利用，尚無正式修補", "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/", "summary": "微軟 12/6 證實地端 Exchange Server Subscription Edition（所有更新版本）的 Outlook 網頁版跨站腳本漏洞遭攻擊利用（CVSS 9.3），攻擊者無需帳號，寄送特製郵件即可觸發。目前沒有永久修補，微軟重新啟用 5 月為 CVE-2026-42897 推出的 CSP 緩解：6 月更新以後的版本由 EEMS 自動套用，其他版本可用 Exchange On-premises Mitigation Tool 手動套用。Exchange 2016／2019 已終止支援、不會修補；有管理者回報 MitigationsBlocked 清單阻擋了緩解措施，須逐台確認是否生效。", "source": "Microsoft（經 BleepingComputer 轉述）", "tags": ["MICROSOFT", "EXCHANGE", "ZERO-DAY", "EXPLOITED"]},
+   {"severity": "high", "title": "澳洲 Woolworths 客戶資料庫遭入侵，約 1,400 萬筆會員資料外洩", "url": "https://bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians", "summary": "澳洲超市龍頭 Woolworths 12/4 揭露，攻擊者存取了含約 1,400 萬筆澳洲會員與客戶資料的資料庫，外洩欄位包括姓名、生日、地址與 Everyday Rewards 卡號，不含銀行資料與密碼。公司已限制 Everyday Rewards App 與網站，資料庫在調查結束前維持離線，並提醒會員提防詐騙。", "source": "Woolworths（經 BleepingComputer 轉述）", "tags": ["DATA-BREACH", "AUSTRALIA", "WOOLWORTHS"]},
+   {"severity": "high", "title": "DoorDash 揭露遭 AI 輔助攻擊入侵，新勒索集團 The Cabal 宣稱犯案", "url": "https://bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack", "summary": "外送平台 DoorDash 12/3 揭露攻擊者以 AI 工具利用漏洞取得未授權存取，外送員資料確定受影響，是否包含顧客與商家尚未說明；新勒索集團 The Cabal 隔日宣稱犯案並公布 690 萬列樣本資料。Have I Been Pwned 統計外洩資料含約 2.74 億個不重複電子郵件，用戶應提防後續釣魚郵件。", "source": "DoorDash（經 BleepingComputer 轉述）", "tags": ["DATA-BREACH", "RANSOMWARE", "AI"]},
+   {"severity": "high", "title": "vBulletin 未驗證 RCE 漏洞 CVE-2026-137330 公開 PoC，論壇管理者須盡速更新", "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/", "summary": "論壇軟體 vBulletin 的「vBulletin2Shell」漏洞讓未登入的攻擊者執行任意指令（CVSS 3.1 評分 9.8），研究人員已公開 PoC，目前尚無在野利用報告、也未列入 CISA KEV。官方 11/19 已釋出 Patch Level 1 修補，據報僅涵蓋 6.2.2 至 6.2.4，更舊的版本須先升級；同批還揭露兩個資料外洩漏洞 CVE-2026-137328、CVE-2026-137329。", "source": "BleepingComputer", "tags": ["CVE-2026-137330", "VBULLETIN", "RCE", "POC"]}
+  ]},
+  {"id": "taiwan", "items": [
+   {"severity": "info", "title": "國防部：12/6 至 12/7 晨偵獲共機 3 架次、2 架次逾越中線，共艦 6 艘、公務船 2 艘", "url": "https://www.cna.com.tw/news/aipl/202612070021.aspx", "summary": "國防部 12/7 通報，12/6 上午 6 時至 12/7 上午 6 時在台海周邊偵獲共機 3 架次，其中 2 架次逾越中線進入北部空域，另有共艦 6 艘、中國公務船 2 艘，國軍以任務機、艦及岸置飛彈系統監控應處。公務船由前幾日的 1 艘增為 2 艘；截至發稿時 12/8 的通報尚未發布。", "source": "中央社", "tags": ["PLA", "MND", "MEDIAN-LINE", "TAIWAN-STRAIT"]},
+   {"severity": "medium", "title": "後續｜雙城論壇送審：陸委會 12/8 聯審會審查上海副市長率領的約百人訪團", "url": "https://news.nextapple.com/politics/20261206/D7F5C89616D0794E97D470CE8B9B366A", "summary": "台北市府送件後，陸委會預定 12/8 召開聯審會，審查由上海副市長盧山率領、含台辦主任與副主任在內的約百人訪團能否來台。主委邱垂正說，審查會看交流是否對等、相互尊重，也會把近年兩岸情勢與「去統戰化」納入考量。", "source": "壹蘋新聞網", "tags": ["CROSS-STRAIT", "TAIWAN", "CHINA", "DIPLOMACY"]}
+  ]},
+  {"id": "geo", "items": [
+   {"severity": "high", "title": "後續｜伊朗海軍稱油輪在荷姆茲東段觸雷起火，UKMTO 另報油輪遭不明拋射物擊中", "url": "https://www.arabnews.com/middle-east/iran-says-oil-tanker-hit-mine-in-hormuz-ukmto-reports-tanker-struck-by-unknown-projectile-3015566", "summary": "路透報導，伊朗海軍 12/7 稱一艘油輪在荷姆茲海峽東段撞上水雷起火，路透未能立即證實；英國海事貿易行動辦公室（UKMTO）另報一艘油輪遭不明拋射物擊中。美軍封鎖與革命衛隊的反制持續推升航運風險，美伊之間仍沒有協議。", "source": "Reuters（經 Arab News 轉載）", "tags": ["IRAN", "HORMUZ", "OIL", "IRGC"]},
+   {"severity": "warning", "title": "中國船隻持續在菲律賓專屬經濟海域活動，小馬可仕下令各機關捍衛海洋權益", "url": "https://bworldonline.com/the-nation/2026/12/07/799399/marcos-backs-unified-stand-on-phl-sea-interests-amid-china-presence-in-eez/", "summary": "菲律賓總統府 12/7 表示，小馬可仕已下令政府機關在中國船隻於菲國專屬經濟海域活動之際捍衛國家海洋權益。此前中國海警才對菲律賓海警船發射水砲，雙方對事發經過說法不一，美國則譴責中方「一再的挑釁行為」。", "source": "BusinessWorld", "tags": ["PHILIPPINES", "SOUTH-CHINA-SEA", "CHINA", "COAST-GUARD"]}
+  ]},
+  {"id": "eco", "items": [
+   {"severity": "warning", "title": "台股 12/7 重挫 2,077.18 點收 38,886.28 點、失守 4 萬點，史上第 4 大跌點；新台幣升 2.6 分", "url": "https://udn.com/news/story/7239/9925530", "summary": "加權指數 12/7 下跌 5.07% 收 38,886.28 點，台積電收在當日最低、台達電跌停，前 20 大權值股只有中華電上漲；媒體多歸因於輝達內控風波與出口管制調查衝擊台灣供應鏈。新台幣逆勢小升 2.6 分收 32.955 元，外匯成交量縮至 18.43 億美元。（數字取自媒體報導，因行情 API 連線被阻擋）", "source": "聯合新聞網", "tags": ["TAIEX", "STOCK-MARKET", "NVIDIA", "TWD"]},
+   {"severity": "warning", "title": "美股 12/7 盤中科技股續弱、布蘭特原油漲至約 92 美元，市場等待聯準會升息", "url": "https://fortune.com/2026/12/07/traders-flinch-as-bitcoin-nvidia-and-the-fed-set-negative-tone-for-stocks/", "summary": "美股 12/7 盤中由科技股領跌，標普 500 一度在 7,215 點附近、那斯達克 100 跌約 1.8%，輝達持續承壓。荷姆茲傳出油輪起火，布蘭特原油漲約 1.4% 至每桶 92 美元上下。（截至撰稿未取得收盤數字，此為盤中近似值）", "source": "Fortune", "tags": ["SP500", "NASDAQ", "BRENT", "NVIDIA"]},
+   {"severity": "info", "title": "聯準會 12/8–9 開會，FedWatch 顯示升息一碼機率約 95%", "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-futures-nasdaq-035227776.html", "summary": "聯準會 12/8–9 舉行今年最後一次會議，市場預期升息一碼至 4.00%–4.25%，10 年期美債殖利率仍在 5% 上方。12/10 將公布 11 月 CPI，是判斷明年利率路徑的關鍵。", "source": "Yahoo Finance", "tags": ["FED", "RATE-HIKE", "INFLATION"]}
+  ]}
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "date": "2026-12-10",
+ "focus": "IIS／ASP.NET「NemesIIS」漏洞 CVE-2026-142748 揭露數小時即遭攻擊、列入 CISA KEV；聯準會升息一碼至 4%–4.25%",
+ "sections": [
+  {
+   "id": "cyber",
+   "items": [
+    {
+     "severity": "critical",
+     "title": "NemesIIS（CVE-2026-142748）：IIS 上的經典 ASP.NET 未驗證 RCE，揭露數小時即遭攻擊、CISA 12/9 列入 KEV",
+     "url": "https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework/",
+     "summary": "漏洞位於 .NET Framework 上經典 ASP.NET 的動態編譯流程，單一特製 HTTP 請求即可在預設 IIS 網站上執行程式碼；ASP.NET Core 與 .NET 5 以上不受影響。揭露後 24 小時內已觀測到逾百次攻擊嘗試與公開 PoC，CISA 於 12/9 列入 KEV。緩解：立即安裝 12 月 .NET Framework 安全更新並重新啟動伺服器，同步更新使用同一管線的第三方 ASP.NET 應用，可監控 IIS 工作程序異常啟動 vbc.exe 作為獵捕指標。",
+     "source": "Rapid7",
+     "tags": [
+      "CVE-2026-142748",
+      "MICROSOFT",
+      "CISA-KEV",
+      "RCE"
+     ]
+    },
+    {
+     "severity": "high",
+     "title": "Ivanti、SAP、WatchGuard 同日修補多個免登入重大漏洞，含三個 CVSS 10.0",
+     "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+     "summary": "Ivanti IT Service Management 有 CVSS 10.0 未驗證 RCE，另修補 Virtual Traffic Manager 缺少驗證漏洞；SAP 12 月公告 61 個漏洞，其中 SAP Commerce Cloud 兩個 10.0 漏洞需升級至 2211-jdk21.21 並重新建置部署，BTP Kyma Runtime API Gateway 亦有 10.0 漏洞（CVE-2026-120164）。WatchGuard 修補兩個 VPN 預驗證記憶體破壞漏洞；廠商稱尚無在野利用，但已有蜜罐觀測到針對 Ivanti ITSM 的攻擊嘗試，建議優先修補對外服務。",
+     "source": "Ivanti／SAP／WatchGuard 安全公告（經 The Hacker News 轉述）",
+     "tags": [
+      "IVANTI",
+      "SAP",
+      "WATCHGUARD",
+      "PATCH"
+     ]
+    },
+    {
+     "severity": "high",
+     "title": "ExtendThemes 外掛通知訊息源遭污染，Kubio 等 8 個 WordPress 外掛被用來植入隱藏管理員帳號",
+     "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+     "summary": "攻擊者未修改外掛程式碼，而是竄改 kubiobuilder.com 與 extendthemes.com 的後台推廣通知 feed，管理員開啟 wp-admin 時即執行腳本，建立隱藏管理員並植入 must-use 外掛掩蓋行蹤。最大受影響外掛 Kubio AI Page Builder 安裝數逾 8 萬；若 12/5–12/7 期間在 Kubio 2.9.5 以下版本開啟過後台，應視為已遭入侵。緩解：封鎖上述兩個 feed、清除快取通知或停用外掛，並移除惡意帳號與 mu-plugin。",
+     "source": "Wordfence（經 The Hacker News 轉述）",
+     "tags": [
+      "WORDPRESS",
+      "SUPPLY-CHAIN",
+      "BACKDOOR"
+     ]
+    },
+    {
+     "severity": "medium",
+     "title": "美國電力公司 NRG Energy 向 SEC 申報資料外洩，客戶姓名、地址與生日遭竊",
+     "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+     "summary": "NRG 表示未授權人士取得含客戶與潛在客戶姓名、住址、出生日期的公司資料，財務資料與發電營運未受影響，受影響人數與入侵時間尚未公布。SecurityWeek 報導 LockBit 宣稱入侵其子公司 Direct Energy 並揚言 12/15 公開資料，但未附證據；客戶應留意冒名詐騙。",
+     "source": "NRG Energy SEC 申報（經 BleepingComputer 轉述）",
+     "tags": [
+      "DATA-BREACH",
+      "ENERGY",
+      "LOCKBIT"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "taiwan",
+   "items": [
+    {
+     "severity": "warning",
+     "title": "國防部：12/8 至 12/9 晨偵獲共機 8 架次進入北部、西南及東部空域，共艦 7 艘、公務船 2 艘",
+     "url": "https://news.pchome.com.tw/politics/mna/20261209/index-79677800014285230001.html",
+     "summary": "國防部統計 12/8 上午 6 時至 12/9 上午 6 時，偵獲共機 8 架次進入北部、西南及東部空域，共艦 7 艘、公務船 2 艘持續在台海周邊活動，國軍以任務機艦及岸置飛彈系統監控應處。共機架次較前一日 3 架次回升，共艦維持每日 6–7 艘水準。（國防部官網本次無法直接存取，數字取自軍聞社轉載。）",
+     "source": "國防部（經軍聞社轉述）",
+     "tags": [
+      "MND",
+      "PLA",
+      "TAIWAN-STRAIT",
+      "ADIZ"
+     ]
+    },
+    {
+     "severity": "medium",
+     "title": "後續｜國台辦批上海台辦正副主任遭禁止來台是「單向卡關」，陸委會：依兩岸情勢判斷、沒有卡關",
+     "url": "https://www.cna.com.tw/news/acn/202612090267.aspx",
+     "summary": "內政部聯審會核准上海副市長盧山率團出席 12/16 雙城論壇，但禁止上海市台辦正副主任入境。國台辦 12/9 批評民進黨政府設障礙，陸委會回應係綜合評估兩岸局勢，台北市副市長林奕華表示遺憾、市長蔣萬安尊重審查結果。",
+     "source": "中央社",
+     "tags": [
+      "CROSS-STRAIT",
+      "MAC",
+      "TAIWAN",
+      "CHINA"
+     ]
+    },
+    {
+     "severity": "warning",
+     "title": "邱垂正示警北京恐推「未統先治」改變台海現狀，國台辦：對台方針一貫",
+     "url": "https://udn.com/news/story/7331/9929298",
+     "summary": "陸委會主委邱垂正表示，若習近平在中共二十一大後連任，北京可能推動「未統先治」以改變台海現狀。國台辦發言人朱鳳蓮回應兩岸同屬一個中國即台海現狀，重申對台方針一貫；陸委會另將中國以「貸款免還」誘台灣人辦中國身分證的情資移請查處。",
+     "source": "聯合報",
+     "tags": [
+      "CROSS-STRAIT",
+      "MAC",
+      "CHINA",
+      "TAIWAN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "geo",
+   "items": [
+    {
+     "severity": "high",
+     "title": "後續｜卡達 LNG 船 Umm Slal 荷姆茲遇襲：伊朗否認、稱觸雷，伊朗海軍揚言目標未達成前海峽不會重開",
+     "url": "https://thedefensepost.com/2026/12/09/qatar-blames-iran-attack-tanker/",
+     "summary": "卡達指控伊朗攻擊其 LNG 運輸船，伊朗 12/9 凌晨否認並稱是水雷所致，同時表示在其要求獲滿足前荷姆茲海峽「永不重開」。卡達約 93% LNG 出口經荷姆茲，國際海事組織自 3 月以來已記錄至少 150 起商船事件，美軍封鎖伊朗航運持續。",
+     "source": "The Defense Post",
+     "tags": [
+      "HORMUZ",
+      "IRAN",
+      "LNG",
+      "MIDDLE-EAST"
+     ]
+    },
+    {
+     "severity": "warning",
+     "title": "路透：川習會前中國秘密審判美籍地震學家，美方視為對川普的回絕",
+     "url": "https://usnews.com/news/world/articles/2026-12-08/exclusive-china-secretly-tries-us-seismologist-ahead-of-trump-xi-meeting-us-officials-and-wife-say",
+     "summary": "據美國官員與當事人妻子，中國不顧美方釋放要求，已閉門審判一名美籍地震學家。此舉發生在川普與習近平本月預定會面前，被視為北京對美方的回絕，可能為峰會增添變數。",
+     "source": "Reuters（經 US News 轉載）",
+     "tags": [
+      "US-CHINA",
+      "CHINA",
+      "DIPLOMACY"
+     ]
+    },
+    {
+     "severity": "medium",
+     "title": "貝森特：中國是美國孤立伊朗行動的「很好的夥伴」",
+     "url": "https://www.scmp.com/news/us/article/3377345/china-very-good-partner-us-campaign-isolate-iran-bessent-says",
+     "summary": "美國財長貝森特在川習會前表示，北京在美國壓縮伊朗石油貿易的行動中表現合作。中國長期是伊朗原油最大買家，其配合程度將直接影響美軍封鎖對伊朗石油收入的打擊效果。",
+     "source": "SCMP",
+     "tags": [
+      "US-CHINA",
+      "IRAN",
+      "SANCTIONS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eco",
+   "items": [
+    {
+     "severity": "warning",
+     "title": "聯準會一致決升息一碼至 4.00%–4.25%，今年第二度升息、不顧川普降息要求",
+     "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+     "summary": "聯準會 12/9 以 12 比 0 一致通過升息 1 碼，聯邦資金利率目標區間升至 4.00%–4.25%，為今年第二次升息，與市場預期一致但違背川普要求降息的呼籲。報導指點陣圖顯示 2027 年可能再升息，FedWatch 先前顯示市場押注 1 月再升息機率約 67%。",
+     "source": "CNBC",
+     "tags": [
+      "FED",
+      "RATE-HIKE",
+      "WARSH"
+     ]
+    },
+    {
+     "severity": "info",
+     "title": "台股 12/9 跌 343.52 點收 38,633.29 點，外資連四賣；新台幣貶 3.7 分收 33.016 元、跌破 33 元",
+     "url": "https://www.cna.com.tw/news/afe/202612090255.aspx",
+     "summary": "Fed 決策前夕市場觀望，加權指數盤中一度跌逾 650 點，終場收 38,633.29 點，成交量縮至約 5,395 億元，台積電跌 10 元收 2,120 元。外資賣超台股約 357 億元，新台幣終結連 9 日 32 元字頭，收 33.016 元創近兩週新低。（Yahoo Finance 即時資料本次無法存取，數字取自媒體報導。）",
+     "source": "中央社",
+     "tags": [
+      "TAIEX",
+      "TWD",
+      "TSMC",
+      "STOCK-MARKET"
+     ]
+    },
+    {
+     "severity": "info",
+     "title": "美股 12/8 反彈：標普 500 收 7,257.08 點、那指收 24,026.10 點；布蘭特原油約 88 美元（近似值）",
+     "url": "https://www.investing.com/analysis/wall-street-closes-higher-ahead-of-the-feds-expected-rate-hike-200693187",
+     "summary": "Fed 決策前一日軟體股帶動反彈，標普 500 漲 0.48%、那斯達克漲 0.84%；12/9 盤中主要指數小幅震盪。布蘭特原油在荷姆茲供應疑慮下約在 88–92 美元區間，各報導數字不一，此為近似值（Yahoo Finance 即時報價無法取得）。",
+     "source": "Investing.com",
+     "tags": [
+      "SP500",
+      "NASDAQ",
+      "BRENT",
+      "OIL"
+     ]
+    }
+   ]
+  }
+ ]
+}

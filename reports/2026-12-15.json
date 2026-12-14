@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-15",
+ "focus": "伊朗稱五艘油輪在荷姆茲觸雷，美軍中央司令部否認，油價反彈；邁阿密 G20 開幕，川習週二晚宴聚焦延長貿易休戰",
+ "sections": [
+  {"id": "cyber", "items": [
+   {"severity": "high", "title": "後續｜Etherscan 證實部分伺服器遭 NemesIIS 與 IIS2Bleed 漏洞入侵", "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html", "summary": "以太坊區塊瀏覽器 Etherscan 揭露，攻擊者利用 ASP.NET 未驗證 RCE 漏洞 NemesIIS（CVE-2026-142748，CVSS 9.8，已列 CISA KEV）與 HTTP.sys 記憶體洩漏漏洞 IIS2Bleed（CVE-2026-145705，CVSS 7.5）入侵部分伺服器，已修補並輪替金鑰與憑證，影響範圍仍在調查。兩者皆已於微軟 12 月 Patch Tuesday 修補；Previdian 統計 NemesIIS 已有逾 26 萬次攻擊嘗試、來自 75 國 3,504 個 IP，所有對外 IIS／ASP.NET 主機應立即更新並檢查入侵跡象。", "source": "Etherscan（經 The Hacker News 轉述）", "tags": ["CVE-2026-142748", "IIS", "EXPLOITED", "CRYPTO"]},
+   {"severity": "high", "title": "澳洲郵政遭入侵，約 500 萬名客戶與 33.5 萬名員工資料外洩", "url": "https://bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers", "summary": "Australia Post 12/4 發現遭入侵、12/8 公告，外洩客戶資料為姓名、地址與電子郵件，另有約 33.5 萬名現任及前員工的薪資資訊遭存取。公司已封鎖系統並通知受影響者，提醒民眾在耶誕包裹旺季提防冒名郵政的釣魚簡訊與郵件。", "source": "Australia Post（經 BleepingComputer 轉述）", "tags": ["DATA-BREACH", "AUSTRALIA", "PHISHING"]},
+   {"severity": "warning", "title": "Deloitte 美國分公司證實薪資紀錄遭未授權存取，事發 11 週後才通知員工", "url": "https://techstartups.com/2026/12/11/deloitte-hacked-big-four-accounting-giant-suffers-cyberattack-exposing-u-s-employee-payroll-data/", "summary": "Deloitte 表示 9/21 有未授權方存取美國內部薪資紀錄，12/10 才以電郵通知員工，稱客戶資料未受影響並已通報執法與監管機關。受影響人數與資料類別尚未公布；有報導指勒索集團 The Gentlemen 曾於 10 月在洩漏站列出 Deloitte，但未獲證實，員工應留意身分盜用與釣魚。", "source": "Deloitte（經 TechStartups 轉述）", "tags": ["DATA-BREACH", "RANSOMWARE", "FINANCE"]},
+   {"severity": "medium", "title": "EVE Online 開發商 Fenris Creations 遭入侵，玩家帳號電郵與角色名稱外洩", "url": "https://www.eveonline.com/news/view/important-eve-online-security-update-11-december-2026", "summary": "攻擊者 12/5 從官方網站取得登入服務的內部憑證並蒐集帳號資料，外洩欄位多為電子郵件、帳號名稱與角色名稱，約 2019 年 6 月前後建立的部分帳號另含全名與生日；金流資料未受影響。官方已撤銷並更換憑證，建議玩家啟用雙因素驗證、更換為獨立密碼。", "source": "Fenris Creations", "tags": ["DATA-BREACH", "CREDENTIAL-THEFT", "MFA"]}
+  ]},
+  {"id": "taiwan", "items": [
+   {"severity": "warning", "title": "川習邁阿密晚宴前：外長預期不會有對台新讓步，約 140 億美元對台軍售仍待川普批准", "url": "https://www.rferl.org/a/china-trump-us-xi-g20-summit-meeting/33917089.html", "summary": "川普與習近平預計 12/15（美東時間週二）在邁阿密 G20 期間晚宴會面，分析人士預期習近平必提台灣但不會是主要議題。台灣外交部長表示不預期川習四會出現新發展或妥協；國會 1 月已非正式放行的約 140 億美元對台軍售案，川普至今仍未批准，是雙方會面的敏感點。", "source": "RFE/RL", "tags": ["TAIWAN", "US-CHINA", "ARMS-SALE", "G20"]},
+   {"severity": "medium", "title": "後續｜上海副市長盧山率團抵台出席雙城論壇，陸委會要求訪團在台不受訪", "url": "https://udn.com/news/story/125094/9940117", "summary": "台北上海雙城論壇 12/16 登場，上海工作團與分論壇團已先抵台，主團由副市長盧山率領，15 日出席圓山飯店歡迎晚宴，維安同步升級。陸委會希望上海團低調、在台期間不接受採訪，北市副市長林奕華證實為既定默契，並批評赴陸時都沒有這種限制；上海台辦正副主任仍未獲准來台。", "source": "聯合報", "tags": ["CROSS-STRAIT", "MAC", "TAIWAN"]},
+   {"severity": "info", "title": "國防部：12/13 至 12/14 晨偵獲共機 3 架次進入北部及西南空域，共艦 6 艘、公務船 1 艘", "url": "https://def.ltn.com.tw/article/breakingnews/5671946", "summary": "國防部 12/14 公布，前一日 6 時至當日 6 時偵獲共機 3 架次，其中主戰機 1 架次進入北部空域，直升機與無人機各 1 架次進入西南空域；另有共艦 6 艘、公務船 1 艘在台海周邊活動。國軍以任務機艦及岸置飛彈系統嚴密監控應處（國防部官網無法直接存取，數字取自媒體轉載）。", "source": "自由時報", "tags": ["PLA", "MND", "TAIWAN-STRAIT", "ADIZ"]}
+  ]},
+  {"id": "geo", "items": [
+   {"severity": "high", "title": "後續｜伊朗革命衛隊稱五艘油輪在荷姆茲觸雷起火，美軍中央司令部否認", "url": "https://english.alarabiya.net/News/middle-east/2026/12/14/us-denies-any-ships-hit-after-iran-claims-mines-hit-five-tankers-in-strait-of-hormuz", "summary": "伊朗革命衛隊稱自週六晚以來有五艘走「未授權」航道的油輪在荷姆茲海峽觸雷起火。美軍中央司令部回應，國際公認航道內從未有船隻觸雷，主要航道今年稍早已由美軍掃雷且維持暢通；但否認範圍僅限公認航道，聯合海事資訊中心（JMIC）亦表示觸雷說法仍未證實，航運風險並未解除。", "source": "Al Arabiya", "tags": ["IRAN", "HORMUZ", "IRGC", "US-IRAN"]},
+   {"severity": "medium", "title": "後續｜邁阿密 G20 開幕，川普迴避習近平是否已同意延長貿易休戰", "url": "https://www.scmp.com/news/us/article/3377911/xi-jinping-lands-miami-g20-fourth-trump-meeting-takes-centre-stage", "summary": "G20 峰會 12/14–15 在川普旗下的 Doral 度假村舉行，習近平已抵達邁阿密，普丁以視訊參與引發爭議。川普上週稱美方將延長 1/10 到期的對中貿易休戰，但被問到習近平是否親自同意時避而不答；週二晚宴預料討論休戰延長與中國稀土出口管制，美方官員淡化重大宣布的可能。", "source": "South China Morning Post", "tags": ["US-CHINA", "G20", "XI-JINPING", "TRUMP"]}
+  ]},
+  {"id": "eco", "items": [
+   {"severity": "warning", "title": "布蘭特原油 12/14 因荷姆茲觸雷消息反彈，盤中約 85 美元", "url": "https://commodity-board.com/crude-oil-prices-rebound-on-reported-mine-strikes-near-hormuz", "summary": "伊朗宣稱多艘油輪在荷姆茲觸雷，激勵空頭回補，布蘭特原油在上週五重挫約 6% 後反彈，盤中約 85 美元、WTI 約 70 美元出頭（近似值，行情 API 無法存取，取自媒體報導）。美方否認觸雷說法、IEA 成員國緊急釋儲延續至 2027 年 2 月，限制油價漲幅。", "source": "CMB News", "tags": ["BRENT", "OIL", "HORMUZ"]},
+   {"severity": "info", "title": "台股 12/14 盤中大漲近千點後回吐，收漲 213.78 點至 37,028.17 點；新台幣升 5.6 分", "url": "https://news.pchome.com.tw/finance/nownews/20261214/index-79722689368611207003.html", "summary": "加權指數開高後盤中最高 37,811.58 點，尾盤自高點回落 783 點，終場漲 0.58% 收 37,028.17 點、成交約 6,153.7 億元，櫃買指數則翻黑跌 1.28%；台積電漲 40 元收 2,050 元，三大法人合計買超約 220 億元。新台幣升值 5.6 分收 33.040 元（數字取自媒體報導）。", "source": "NOWnews", "tags": ["TAIEX", "TSMC", "TWD", "STOCK-MARKET"]},
+   {"severity": "info", "title": "美股 12/14 期貨小漲，市場等待甲骨文財報檢驗 AI 交易", "url": "https://247wallst.com/investing/2026/12/14/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-8/", "summary": "上週標普 500 週跌 3.2% 收 7,066.17 點、那指收 23,587.96 點，為 2018 年以來最差的 12 月開局；週一盤前標普期貨約漲 0.2%（近似值）。甲骨文盤後公布財報，加上本週英國、歐洲與日本央行利率決策，市場波動料持續。", "source": "24/7 Wall St.", "tags": ["SP500", "NASDAQ", "AI", "STOCK-MARKET"]}
+  ]}
+ ]
+}

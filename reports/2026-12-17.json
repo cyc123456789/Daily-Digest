@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "focus": "CISA 將 VMware vCenter（CVE-2026-123903）與 ONLYOFFICE 漏洞列入 KEV、限 12/18 前修補；伊朗稱四艘油輪在荷姆茲起火",
+ "focus": "CISA 將 VMware vCenter 漏洞 CVE-2026-123903 列入 KEV、限 12/18 前修補；伊朗再稱四艘油輪在荷姆茲起火",
  "sections": [
   {"id": "cyber", "items": [
    {"severity": "critical", "title": "VMware vCenter 驗證繞過漏洞 CVE-2026-123903 與 ONLYOFFICE Workspace 漏洞 CVE-2026-142119 遭在野利用，CISA 12/15 列入 KEV", "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html", "summary": "CISA 12/15 將 Broadcom VMware vCenter Server 驗證繞過漏洞 CVE-2026-123903 與 ONLYOFFICE Workspace 漏洞 CVE-2026-142119 列入 KEV，兩者 CVSS 皆 9.8，聯邦機關須於 12/18 前修補。兩個漏洞原廠 11 月已釋出修補，尚未更新的 vCenter 與 ONLYOFFICE Workspace 應立即套用 11 月以後的版本，vCenter 管理介面勿對外暴露。（CISA KEV 原始資料無法直接抓取，條目資訊經媒體轉述）", "source": "CISA（經 The Hacker News 轉述）", "tags": ["CVE-2026-123903", "VMWARE", "CISA-KEV", "AUTH-BYPASS"]},

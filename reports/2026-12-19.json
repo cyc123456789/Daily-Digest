@@ -1,0 +1,208 @@
+{
+ "date": "2026-12-19",
+ "focus": "Barracuda 郵件閘道 ESG 漏洞 CVE-2026-151754 遭在野利用取得 root，CISA 限 12/20 前修補",
+ "sections": [
+  {
+   "id": "cyber",
+   "items": [
+    {
+     "severity": "critical",
+     "title": "Barracuda ESG 命令注入漏洞 CVE-2026-151754 遭利用取得 root，CISA 列入 KEV 並要求鑑識排查",
+     "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+     "summary": "CISA 12/17 將 Barracuda Email Security Gateway 未驗證 OS 命令注入漏洞 CVE-2026-151754（CVSS 9.2–9.8）列入 KEV，Barracuda 證實攻擊者已取得設備 root、留下持久化惡意檔案並刪除日誌；受影響為 9.4.0.033 以前版本，11 月的修補無法涵蓋此漏洞。同批列入 PingAM 7.0.0–8.1.1 權限提升漏洞 CVE-2026-133146（開放自助註冊的部署受影響），兩者 CISA 都要求聯邦機構 12/20 前修補並做入侵鑑識。ESG 用戶應立即確認已升級至 9.4.0.033 以上並檢查是否遭植入。",
+     "source": "CISA／Barracuda（經 The Hacker News 轉述）",
+     "tags": [
+      "CISA-KEV",
+      "BARRACUDA",
+      "CVE-2026-151754",
+      "EXPLOITED"
+     ]
+    },
+    {
+     "severity": "high",
+     "title": "Drupal 核心 JSON:API 存取控制漏洞 CVE-2026-154269 遭在野利用，未登入即可讀取受限資料",
+     "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+     "summary": "Drupal 安全團隊證實 JSON:API 模組存取檢查不足的漏洞已遭利用，未驗證攻擊者可讀取受限內容，但無法修改資料或執行程式碼；CISA 12/17 列入 KEV、限 12/20 前修補。修補版本為 12.0.1、11.5.1、11.4.15 與 10.6.24（已 EOL 的 Drupal 10 破例釋出），未啟用 JSON:API 的網站不受影響，無法立即更新者可暫時解除安裝該模組。",
+     "source": "Drupal Security Team（經 The Hacker News 轉述）",
+     "tags": [
+      "DRUPAL",
+      "CVE-2026-154269",
+      "CISA-KEV",
+      "EXPLOITED"
+     ]
+    },
+    {
+     "severity": "high",
+     "title": "波蘭能源巨頭 Orlen 遭網攻，Płock 煉油廠與 IT 斷開、天然氣交易暫停，波蘭官方指向俄羅斯",
+     "url": "https://www.insurancejournal.com/news/international/2026/12/17/896290.htm",
+     "summary": "Orlen 12/17 遭網攻，Płock 煉油廠被迫與企業 IT 網路切斷改以孤島模式運轉，波蘭電力交易所的天然氣交易暫停，部分加油站刷卡受影響，捷克 Unipetrol 與立陶宛 30 座加油站也受波及。波蘭數位部長稱已確認部署勒索軟體，但 CERT Polska 認為攻擊無財務動機，能源部長評估俄羅斯最可能是幕後黑手；國營電力公司 Tauron 另在調查客戶資料可能外洩。",
+     "source": "Insurance Journal",
+     "tags": [
+      "RANSOMWARE",
+      "ENERGY",
+      "POLAND",
+      "RUSSIA"
+     ]
+    },
+    {
+     "severity": "high",
+     "title": "1Password 證實 11 月遭入侵源自假求職面試，美國區客戶帳戶資料外洩",
+     "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+     "summary": "假招募人員透過 LinkedIn 誘使開發者在個人電腦執行含惡意程式的程式測驗，攻擊者再竊取 GitHub token 下載私有程式庫，並利用部署流程缺口將未審查程式碼推上正式服務，竊走 1Password.com（美國區）的姓名、電郵、帳戶識別碼、SRP 參數與邀請／復原 token。官方 12/17 更新稱無證據顯示保險庫遭存取，這些資料單獨無法開啟帳戶；加拿大、歐洲區不受影響。用戶應留意鎖定 1Password 的釣魚郵件。",
+     "source": "1Password（經 BleepingComputer 轉述）",
+     "tags": [
+      "1PASSWORD",
+      "DATA-BREACH",
+      "SUPPLY-CHAIN",
+      "GITHUB"
+     ]
+    },
+    {
+     "severity": "warning",
+     "title": "疑伊朗間諜行動 RandApp 偽冒大西洋理事會與 CBS 新聞網站，對智庫學者投放 macOS／Windows 後門",
+     "url": "https://www.iru.com/blog/randapp-iranian-espionage-campaign",
+     "summary": "資安公司 Iru 揭露自 7 月起的行動：仿冒 CBS 新聞（cbsnews[.]date）與大西洋理事會會議入口網站，以 ClickFix 式假 Cloudflare 驗證誘騙 Mac 用戶在終端機執行指令，安裝 .NET 後門 DotNetAgent；Windows 端則投放以 COM 劫持持久化的 umpdc.dll。鎖定智庫研究員、學者與前官員，Iru 以中等信心歸因伊朗政府；防禦上應禁止使用者依網頁指示貼上終端機指令並封鎖相關網域。",
+     "source": "Iru",
+     "tags": [
+      "IRAN",
+      "APT",
+      "ESPIONAGE",
+      "BACKDOOR"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "taiwan",
+   "items": [
+    {
+     "severity": "warning",
+     "title": "台日簽署經濟架構協議，北京向東京提嚴正交涉、批「倚外謀獨」",
+     "url": "https://news.pchome.com.tw/internation/m00361/20261218/index-79755418168824361011.html",
+     "summary": "台灣日本關係協會與日本台灣交流協會 12/16 在東京簽署台日經濟架構協議（EFA），將在經濟韌性、數位貿易、貿易便捷化等五大領域合作，協議未涉及關稅減讓。中國外交部發言人郭嘉昆 12/17 表示已向日方提出嚴正交涉，敦促日本停止在台灣問題上「挑釁越線」，中日關係自高市早苗台海發言後持續緊繃。",
+     "source": "PChome 新聞",
+     "tags": [
+      "TAIWAN",
+      "JAPAN",
+      "CHINA",
+      "DIPLOMACY"
+     ]
+    },
+    {
+     "severity": "info",
+     "title": "國防部：12/17 至 12/18 晨偵獲共機 3 架次進入北部、西南及東部空域，共艦 6 艘、公務船 1 艘",
+     "url": "https://news.pchome.com.tw/politics/mna/20261218/index-79755560086119230001.html",
+     "summary": "國防部 12/18 公布，截至當日上午 6 時偵獲共機 3 架次，分別進入北部、西南及東部空域，另有共艦 6 艘、公務船 1 艘在台海周邊活動，國軍嚴密監控應處。共艦數維持近期 6–7 艘水準，共機架次偏低。（國防部網站本次無法直接存取，數字取自軍聞社轉載報導）",
+     "source": "軍聞社（經 PChome 新聞轉載）",
+     "tags": [
+      "MND",
+      "PLA",
+      "ADIZ",
+      "TAIWAN-STRAIT"
+     ]
+    },
+    {
+     "severity": "medium",
+     "title": "美眾議院美中委員會發布《臺灣十項建議》，對台軍售積壓逾 317 億美元、建議改小批量常態交付",
+     "url": "https://def.ltn.com.tw/article/breakingnews/5676608",
+     "summary": "美國眾議院美中戰略競爭特別委員會報告指出，截至 2026 年 3 月對台軍售積壓總額達 317.2 億美元，未交付項目逾 210 億美元，建議華府改採規模較小、頻率較高的常態化交付，並提出深化美台與區域防務合作等十項建議。報告出爐時正值川習會後外界關注 140 億美元對台軍售案是否延宕。",
+     "source": "自由時報",
+     "tags": [
+      "ARMS-SALE",
+      "US",
+      "TAIWAN",
+      "CONGRESS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "geo",
+   "items": [
+    {
+     "severity": "high",
+     "title": "後續｜伊朗 24 小時內攻擊至少 8 艘油輪、創開戰以來單日紀錄，宣稱船隻須經其軍方許可才能通行",
+     "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+     "summary": "多個海事安全機構報告 12/17 波斯灣與荷姆茲海峽一帶至少 5 至 8 艘油輪遇襲，其中 6 艘載運原油，攻擊範圍已延伸至海峽以外。伊朗稱其中兩艘在船對船轉運時觸雷，並宣稱船隻通行須獲伊朗軍方許可；美國對伊朗港口的海上封鎖已使伊朗原油出口停擺。",
+     "source": "CNBC",
+     "tags": [
+      "HORMUZ",
+      "IRAN",
+      "IRGC",
+      "SHIPPING"
+     ]
+    },
+    {
+     "severity": "warning",
+     "title": "北韓痛批日本研議引進核動力潛艦是「戰爭賭博」，揚言擴大對日打擊範圍",
+     "url": "https://www.koreaherald.com/article/10973882",
+     "summary": "北韓 12/18 譴責日本檢討引進核動力潛艦，稱此舉是危險的「戰爭賭博」，並警告將擴大軍方對日本的打擊目標範圍。北韓本月初才在金正恩訪中後連兩天試射彈道飛彈，並揚言將北海道飛彈部署地列入打擊座標，日朝緊張持續升高。",
+     "source": "The Korea Herald",
+     "tags": [
+      "NORTH-KOREA",
+      "JAPAN",
+      "NUCLEAR",
+      "MISSILE"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eco",
+   "items": [
+    {
+     "severity": "warning",
+     "title": "日本央行升息一碼至 1.5%、創 31 年新高，植田和男稱每次會議都會考慮再升息",
+     "url": "https://www.japantimes.co.jp/business/2026/12/18/economy/boj-raises-rates/",
+     "summary": "日本央行 12/18 以 7 比 2 決議將政策利率由 1.25% 調升至約 1.5%，12/21 生效，為今年第三度升息、1989 年以來最快緊縮步調；兩名委員主張按兵不動。日本 11 月核心 CPI 年增 2.6%，央行警示基礎通膨可能超標，維持進一步升息指引。至此英、歐、日央行超級週結束，歐洲央行升息至 2.75%、英國央行按兵不動。",
+     "source": "The Japan Times",
+     "tags": [
+      "BOJ",
+      "RATE-HIKE",
+      "JAPAN",
+      "INFLATION"
+     ]
+    },
+    {
+     "severity": "warning",
+     "title": "美股 12/17 晶片股暴漲：標普 500 大漲 3.19% 收 7,196.60 點、那指漲 4.14%，輝達漲近 12%",
+     "url": "https://www.chron.com/business/article/how-major-us-stock-indexes-fared-thursday-22586631.php",
+     "summary": "美股 12/17 全面大漲，標普 500 漲 3.19% 收 7,196.60 點、為今年第二大單日漲幅，那斯達克漲 4.14% 收 24,420.18 點，道瓊漲約 2.2% 收 48,973.79 點，輝達大漲近 12% 領軍、所有類股收紅。（Yahoo Finance 介面無法存取，數字取自新聞報導）",
+     "source": "AP（經 Houston Chronicle 轉載）",
+     "tags": [
+      "SP500",
+      "NASDAQ",
+      "SEMICONDUCTOR",
+      "STOCK-MARKET"
+     ]
+    },
+    {
+     "severity": "info",
+     "title": "台股 12/18 盤中漲逾千點後回吐，收漲 170.15 點至 38,437.38 點、成交量破兆；新台幣升 1.5 分收 33.105 元",
+     "url": "https://finance.ettoday.net/news/3291047",
+     "summary": "加權指數 12/18 收 38,437.38 點、漲 0.44%，成交量 1 兆 211.88 億元，盤中一度大漲逾千點但漲幅回吐約 85%；台積電漲 35 元收 2,125 元，櫃買指數則跌 1.14%。新台幣兌美元收 33.105 元、升值 1.5 分，全週小貶約 0.03%。（Yahoo Finance 介面無法存取，數字取自新聞報導）",
+     "source": "ETtoday 財經雲",
+     "tags": [
+      "TAIEX",
+      "TWD",
+      "TSMC",
+      "STOCK-MARKET"
+     ]
+    },
+    {
+     "severity": "info",
+     "title": "布蘭特原油 12/17 漲 4% 收 89.66 美元，油輪遇襲推升、全週可望漲約 5%",
+     "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+     "summary": "伊朗擴大攻擊油輪，布蘭特原油期貨 12/17 漲 4% 收 89.66 美元，WTI 收 81.51 美元；12/18 亞洲早盤小幅回落至約 88.5 美元（近似值），全週可望上漲約 5%，扭轉先前市場聚焦供給過剩的跌勢。",
+     "source": "CNBC",
+     "tags": [
+      "BRENT",
+      "OIL",
+      "HORMUZ",
+      "ENERGY"
+     ]
+    }
+   ]
+  }
+ ]
+}

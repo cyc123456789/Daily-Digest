@@ -1,0 +1,69 @@
+{
+ "date": "2026-12-22",
+ "focus": "伊朗稱荷姆茲再有兩艘油輪觸雷爆炸，布蘭特原油站穩 90 美元；台股 12/21 大漲 1,083 點收 39,520 點、逼近四萬點",
+ "sections": [
+  {"id": "cyber", "items": [
+   {"severity": "high", "title": "Konami 日本線上商店 Konami Style 遭入侵，最多約 224 萬筆會員資料與 600 萬筆配送紀錄恐外洩",
+    "url": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
+    "summary": "Konami 數位娛樂 12/16 公告日本限定的 Konami Style 線上商店遭第三方入侵，2003 年 7 月至 2026 年 12 月 16 日註冊的最多約 224 萬筆會員資料（姓名、生日、電話、地址、電郵、購買紀錄、登入 ID）及約 600 萬筆配送紀錄可能外洩，部分已購買的 PC 遊戲與 DLC 序號也受波及。Konami 表示密碼與信用卡資訊未外洩；使用者應留意冒名釣魚信件，並檢查已購數位序號是否遭盜用。",
+    "source": "Konami（經 SecurityWeek 轉述）",
+    "tags": ["KONAMI", "DATA-BREACH", "JAPAN", "GAMING"]},
+   {"severity": "warning", "title": "卡巴斯基：Coruna、DarkSword iOS 攻擊套件擴散至大規模攻擊，鎖定加密貨幣錢包與社群帳號",
+    "url": "https://www.kaspersky.com/about/press-releases/kaspersky-uncovers-iphone-attacks-using-coruna-and-darksword-to-steal-cryptocurrency-and-hijack-instagram-and-telegram-accounts",
+    "summary": "卡巴斯基 12/21 發布研究，指 Coruna 與 DarkSword 兩套 iPhone 漏洞攻擊鏈已用於大規模攻擊，竊取加密貨幣並劫持 Instagram、Telegram 帳號。Coruna 針對 iOS 13 至 17.2.1，DarkSword 針對 iOS 18.4 至 18.7；相關漏洞 Apple 均已修補，建議盡速升級至最新 iOS／iPadOS 26，無法升級的舊裝置應避免點擊不明連結。",
+    "source": "Kaspersky",
+    "tags": ["APPLE", "IOS", "EXPLOIT-KIT", "CRYPTO"]},
+   {"severity": "warning", "title": "中國關聯 StormBamboo 盜用尼泊爾政府信箱，以水災求援信對逾 200 個藏人組織投放 Sliver 後門",
+    "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+    "summary": "Volexity 揭露中國關聯間諜組織 StormBamboo 在 8 月尼泊爾—西藏水災約一週後，利用遭劫持的尼泊爾巴格馬蒂省政府電郵帳號與遭入侵的印度政府網站，寄送偽冒災民求援信給逾 200 個目標，主要為藏人與尼泊爾組織，最終植入 Sliver 遠端控制程式。NGO 與公部門應封鎖相關 IOC，並對來自政府信箱但要求下載附件的信件加強驗證。",
+    "source": "Volexity（經 The Hacker News 轉述）",
+    "tags": ["CHINA", "APT", "ESPIONAGE", "PHISHING"]},
+   {"severity": "medium", "title": "微軟將後量子密碼遷移期限提前兩年至 2027 年底，稱 AI 可能找出現行加密演算法弱點",
+    "url": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/",
+    "summary": "微軟 12/18 宣布，關鍵產品與服務將在 2027 年底前完成後量子密碼（PQC）轉換，比原訂 2029 年提早兩年，採現行加密與 PQC 並用的混合模式，並加入 Linux 基金會的 PQC Alliance。這是繼 12/2 NSA 要求加速 PQC 轉換後的大廠跟進；企業可先盤點 RSA 3072 位元以下金鑰等不合規加密，規劃混合加密遷移。",
+    "source": "Microsoft（經 CyberScoop 轉述）",
+    "tags": ["MICROSOFT", "POST-QUANTUM", "CRYPTOGRAPHY", "AI"]}
+  ]},
+  {"id": "taiwan", "items": [
+   {"severity": "warning", "title": "川習四會後台灣官員：延宕數月的 140 億美元對台軍售可望進展，美方或分批小額批准",
+    "url": "https://www.rfa.org/mandarin/zhengzhi/waijiao/2026/12/17/us-armsole-taiwan/",
+    "summary": "台灣高層官員向自由亞洲電台表示，美中元首年內密集會晤結束後，延宕數月的對台軍售可望推進；CNN 引述台方官員稱美方將在未來數月陸續批准多筆較小軍售，合計約 140 億美元。白宮至今仍未正式知會國會，美眾議院則已於 12/16 口頭表決通過加速對台軍售的「豪豬法案」。",
+    "source": "自由亞洲電台",
+    "tags": ["TAIWAN", "ARMS-SALE", "US-CHINA", "CONGRESS"]},
+   {"severity": "info", "title": "國防部：12/20 至 12/21 晨未偵獲共機，共艦 5 艘、公務船 1 艘，基隆以北 96 浬偵獲空飄氣球 1 顆",
+    "url": "https://def.ltn.com.tw/article/breakingnews/5678981",
+    "summary": "國防部 12/21 公布，自 12/20 上午 6 時至 12/21 上午 6 時，國軍未偵獲共機擾台，但偵獲共艦 5 艘次、公務船 1 艘次持續在台海周邊活動，另於基隆以北 96 浬偵獲中共空飄氣球 1 顆。已連續兩日無共機、共艦維持 5 艘，國軍以任務機艦及岸置飛彈系統監控應處。",
+    "source": "國防部（經自由時報轉述）",
+    "tags": ["MND", "PLA", "TAIWAN-STRAIT", "BALLOON"]}
+  ]},
+  {"id": "geo", "items": [
+   {"severity": "high", "title": "後續｜伊朗革命衛隊稱再有兩艘「違規」油輪在荷姆茲觸雷爆炸，胡塞威脅沙國紅海港口",
+    "url": "https://www.investing.com/news/economy-news/iran-says-two-more-tankers-hit-mines-in-hormuz-raising-risk-of-clash-with-us-5096549",
+    "summary": "伊朗革命衛隊海軍稱 12/20 晚間又有兩艘關閉 AIS、走「虛構航線」的油輪在荷姆茲海峽觸雷爆炸起火後遭棄船，週末累計已逾六艘，伊方稱這是對抗美國海上封鎖的「新階段」；相關說法未獲獨立證實，美方先前曾否認主航道有雷。另胡塞武裝揚言將吉達等沙國紅海港口列為攻擊目標，沙國因荷姆茲受阻而高度依賴的紅海出口航線風險升高。",
+    "source": "Reuters（經 Investing.com 轉述）",
+    "tags": ["IRAN", "HORMUZ", "IRGC", "SHIPPING"]},
+   {"severity": "medium", "title": "後續｜美商務部新一波實體清單共 47 個實體，日本 3 家企業入列；參院一致通過強化晶片出口管制法案",
+    "url": "https://www.cna.com.tw/news/aopl/202612200040.aspx",
+    "summary": "美國商務部工業暨安全局 12/18 將日本、新加坡、台灣等地共 47 個實體列入出口管制清單，其中包括 3 家日本企業，指其涉及將輝達先進晶片轉運至中國。另據報導，美國參議院已一致通過強化晶片出口管制的法案，預料眾議院也可通過後送交川普簽署。",
+    "source": "中央社",
+    "tags": ["EXPORT-CONTROL", "ENTITY-LIST", "AI-CHIP", "JAPAN"]}
+  ]},
+  {"id": "eco", "items": [
+   {"severity": "warning", "title": "台股 12/21 大漲 1,083.31 點收 39,520.69 點、連四紅；新台幣升 7.3 分收 33.032 元",
+    "url": "https://finance.ettoday.net/news/3292378",
+    "summary": "加權指數 12/21 大漲 1,083.31 點、漲幅 2.82%，收 39,520.69 點，站回月線並逼近 4 萬點，成交值約 7,250 億元；台積電漲 3.29% 收 2,195 元，資安股受微軟加速後量子密碼升級題材帶動走強。三大法人買超 602.88 億元，其中外資買超 472.15 億元；新台幣升 7.3 分收 33.032 元（指數與匯率因 Yahoo Finance API 無法連線，採媒體報導數字）。",
+    "source": "ETtoday",
+    "tags": ["TAIEX", "STOCK-MARKET", "TSMC", "TWD"]},
+   {"severity": "warning", "title": "布蘭特原油 12/21 早盤約 90.50 美元，油輪遇襲與沙國能源設施風險撐盤",
+    "url": "https://piqmarkets.com/story/brent-rises-0-53-to-90-50-on-middle-east-supply-concerns",
+    "summary": "布蘭特原油 12/21 早盤上漲約 0.53% 至每桶 90.50 美元附近，WTI 約 81.19 美元，延續上週約 6% 的週漲幅；荷姆茲油輪接連爆炸與胡塞威脅沙國紅海港口，加深中東供應中斷疑慮。（價格為近似值，因 Yahoo Finance API 無法連線改採媒體報價）",
+    "source": "PiQ",
+    "tags": ["BRENT", "OIL", "ENERGY", "HORMUZ"]},
+   {"severity": "info", "title": "美股耶誕短週開盤走高：標普 500 盤中約 7,328 點，週五收 7,301.33 點",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html",
+    "summary": "美股 12/18 標普 500 漲 1.46% 收 7,301.33 點、那斯達克漲 1.92% 收 24,888.18 點、道瓊收 49,574.63 點，三大指數連三漲。12/21 耶誕短週首日開高，標普 500 盤中約 7,328.78 點（+0.38%）、那指約 24,923 點（+0.14%），市場等待 12/23 公布的 11 月 PCE 與第三季 GDP 終值（盤中數字為近似值）。",
+    "source": "Yahoo Finance",
+    "tags": ["SP500", "NASDAQ", "STOCK-MARKET", "PCE"]}
+  ]}
+ ]
+}

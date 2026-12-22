@@ -1,0 +1,206 @@
+{
+ "date": "2026-12-23",
+ "focus": "伊朗稱襲擊科威特美軍基地，油輪攻擊擴及伊拉克巴斯拉，布蘭特原油衝破 93 美元；美晶片管制法案送交川普，台股跌 853 點",
+ "sections": [
+  {
+   "id": "cyber",
+   "items": [
+    {
+     "severity": "high",
+     "title": "Apple 釋出 iOS 27.3.1，修補疑遭用於針對性攻擊的 MobileBackup 零日漏洞 CVE-2026-145459",
+     "url": "https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup/",
+     "summary": "Apple 12/21 釋出 iOS／iPadOS 27.3.1，修補 MobileBackup 漏洞 CVE-2026-145459：備份過程若處理惡意 SQLite 資料庫，可能導致任意程式碼執行。Apple 表示，該漏洞可能已在 iOS 27.3 之前的版本上，被用於針對特定人士的極精密攻擊。修補只列在 27.3.1，已升級到 27.3 的裝置也應再更新；目前未查到列入 CISA KEV 的消息。",
+     "source": "Apple（經 CyberScoop 轉述）",
+     "tags": [
+      "APPLE",
+      "IOS",
+      "ZERO-DAY",
+      "CVE-2026-145459"
+     ]
+    },
+    {
+     "severity": "high",
+     "title": "SonicWall SMA 1000 管理介面驗證繞過漏洞 CVE-2026-152654（CVSS 9.8），原廠接獲疑似攻擊嘗試",
+     "url": "https://www.ionix.io/threat-center/cve-2026-152654/",
+     "summary": "SonicWall 12/17 公告 SMA 1000 管理主控台 REST API 存在驗證繞過漏洞，能連到管理介面的人不必登入，就能讀取設定並更改安全設定。受影響的是 6210、7210、8200v 機型的 12.4.3-03670 及更早 12.4.x 韌體，應升級至 12.4.3-04052 或更新版本，並限制管理介面對外開放、檢查有無入侵跡象。原廠稱已知有疑似攻擊嘗試，但尚未證實有客戶受害。",
+     "source": "SonicWall PSIRT（經 IONIX 轉述）",
+     "tags": [
+      "SONICWALL",
+      "AUTH-BYPASS",
+      "PATCH",
+      "CVE-2026-152654"
+     ]
+    },
+    {
+     "severity": "high",
+     "title": "Guitar Center 資料外洩波及近 440 萬人，支付卡資訊曝光",
+     "url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+     "summary": "美國樂器零售商 Guitar Center 向州政府申報，11 月 27 日偵測到的資安事件影響 4,372,397 人，外洩內容為支付卡資訊，12/23 起寄發通知。公司未說明入侵手法，也未交代受影響的是線上還是門市交易。曾在該店刷卡的消費者應檢查帳單，必要時申請換卡。",
+     "source": "Guitar Center 州政府申報文件（經 SecurityWeek 轉述）",
+     "tags": [
+      "DATA-BREACH",
+      "US",
+      "FINANCE"
+     ]
+    },
+    {
+     "severity": "warning",
+     "title": "美國郵政署 USPS 證實遭網攻，勒索集團 The Cabal 宣稱竊得客戶與員工資料",
+     "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+     "summary": "USPS 證實發生資安事件並稱已控制，系統維持運作，但未說明是否有資料遭竊。The Cabal 12/19 將 USPS 列上外洩網站，宣稱握有客戶紀錄、地址、員工名錄與約 5,700 組明文密碼，說法尚未經獨立查證。受影響系統與入侵途徑未公布；用戶應提防年節期間冒名的包裹簡訊，重複使用的密碼也應更換。",
+     "source": "USPS（經 BleepingComputer 轉述）",
+     "tags": [
+      "DATA-BREACH",
+      "EXTORTION",
+      "GOVERNMENT",
+      "US"
+     ]
+    },
+    {
+     "severity": "warning",
+     "title": "歐洲之星供應商應用程式遭駭，部分旅客資料外洩",
+     "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+     "summary": "歐洲之星 12/21 揭露，攻擊者入侵一家未具名供應商的應用程式後取得客戶資料，受影響人數尚未公布。公司表示付款、護照與密碼資訊未外洩。近期訂票的旅客應提防假冒退款或改票的釣魚信；企業可藉此檢視第三方應用程式能存取哪些客戶資料。",
+     "source": "Eurostar（經 BleepingComputer 轉述）",
+     "tags": [
+      "DATA-BREACH",
+      "SUPPLY-CHAIN",
+      "EUROPE"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "taiwan",
+   "items": [
+    {
+     "severity": "warning",
+     "title": "共軍再以「聯合戰備警巡」擾台：12/22 偵獲共機 14 架次，11 架次越中線",
+     "url": "https://www.cna.com.tw/news/aipl/202612220193.aspx",
+     "summary": "國防部表示，12/22 上午 11 時 22 分起陸續偵獲殲-16、殲-10、蘇愷-30、運-9 電偵機及無人機等共機 14 架次出海，其中 11 架次逾越中線，進入北部、中部、西南及東部空域，配合共艦執行「聯合戰備警巡」。媒體指出這是雙城論壇後首次。國軍以任務機、艦及岸置飛彈系統監控應處。",
+     "source": "國防部（經中央社轉述）",
+     "tags": [
+      "PLA",
+      "MND",
+      "TAIWAN-STRAIT",
+      "ADIZ"
+     ]
+    },
+    {
+     "severity": "info",
+     "title": "國防部：12/21 至 12/22 晨偵獲共機 9 架次、共艦 6 艘；中共酒泉火箭飛越西南防空識別區",
+     "url": "https://money.udn.com/money/story/7307/9954797",
+     "summary": "國防部統計，12/21 上午 6 時至 12/22 上午 6 時偵獲共機 9 架次，其中 7 架次進入西南及東部空域，另有共艦 6 艘、公務船 1 艘；此前兩日未偵獲共機。中共 12/22 凌晨 2 時 37 分自甘肅酒泉發射運載火箭，航跡經台灣西南防空識別區飛向西太平洋，高度在大氣層外，國防部稱無危害。",
+     "source": "國防部（經經濟日報轉述）",
+     "tags": [
+      "MND",
+      "PLA",
+      "ADIZ",
+      "TAIWAN-STRAIT"
+     ]
+    },
+    {
+     "severity": "medium",
+     "title": "AIT 處長谷立言：台灣面對中國假訊息與網攻，正加速發展無人機",
+     "url": "https://www.washingtontimes.com/news/2026/dec/21/us-diplomat-taiwan-battling-chinese-disinformation-cyberattacks/",
+     "summary": "美國在台協會處長谷立言受訪表示，台灣一面因應中國的假訊息、網路攻擊與軍事壓力，一面為可能的攻擊做防衛準備。相關報導引述他的說法指出，台灣無人機零組件出口每年成長約 700%，多數銷往中歐。",
+     "source": "The Washington Times",
+     "tags": [
+      "TAIWAN",
+      "US",
+      "CHINA",
+      "DRONE"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "geo",
+   "items": [
+    {
+     "severity": "critical",
+     "title": "伊朗革命衛隊稱以飛彈與無人機襲擊科威特美軍基地，科威特啟動防空攔截",
+     "url": "https://www.business-standard.com/amp/world-news/iran-claims-attack-on-us-base-in-kuwait-as-gulf-tensions-escalate-again-126122200075_1.html",
+     "summary": "伊朗革命衛隊宣稱攻擊科威特阿里薩勒姆空軍基地的美軍愛國者飛彈系統，並稱是報復美方侵犯領空及在賈斯克附近的攻擊。科威特軍方表示防空系統攔截了來襲的飛彈與無人機；報導發布時美軍中央司令部尚未回應，伊方宣稱的戰果未獲證實。",
+     "source": "Business Standard",
+     "tags": [
+      "IRAN",
+      "IRGC",
+      "US-IRAN",
+      "MISSILE"
+     ]
+    },
+    {
+     "severity": "high",
+     "title": "後續｜油輪攻擊擴及伊拉克巴斯拉，胡塞宣稱再襲沙國能源設施",
+     "url": "https://www.thenationalnews.com/business/energy/2026/12/22/brent-tops-93-as-tanker-attacks-spread-to-iraqs-basra/",
+     "summary": "一艘巴拿馬籍油輪 12/22 在伊拉克巴斯拉港遭不明投射物擊中，油輪遇襲範圍從荷姆茲與阿曼外海擴大到伊拉克。胡塞武裝同日宣稱攻擊沙國國家石油公司設施、吉贊港與烏斯馬尼亞天然氣處理廠，伊朗革命衛隊則稱荷姆茲附近有四艘油輪起火。胡塞與伊朗的說法均未獲獨立證實。",
+     "source": "The National",
+     "tags": [
+      "HORMUZ",
+      "SHIPPING",
+      "HOUTHI",
+      "SAUDI-ARABIA"
+     ]
+    },
+    {
+     "severity": "warning",
+     "title": "後續｜美眾院 331 比 0 通過 AI 晶片出口管制法案、送交川普，中國商務部揚言反制",
+     "url": "https://qz.com/house-passes-ai-chip-export-controls-bill-trump-122126",
+     "summary": "美國眾議院 12/21 以 331 比 0 通過晶片出口管制法案，參議院先前已一致通過，現待川普簽署，白宮尚未表明立場。法案要求出口晶片具備位置驗證等防護並提高罰則，另據中央社報導，也收緊中國企業在海外取得算力的管道。中國商務部揚言反制，日本與歐盟也表達不滿。",
+     "source": "Quartz",
+     "tags": [
+      "EXPORT-CONTROL",
+      "AI-CHIP",
+      "US-CHINA",
+      "CONGRESS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eco",
+   "items": [
+    {
+     "severity": "warning",
+     "title": "布蘭特原油 12/22 盤中衝破 93 美元、漲逾 3%，中東能源設施與油輪接連遇襲",
+     "url": "https://www.brecorder.com/news/40454754/oil-prices-jump-more-than-3-on-escalating-middle-east-attacks",
+     "summary": "布蘭特原油 12/22 盤中漲逾 3%，各家報價介於每桶 93.35 至 93.63 美元，WTI 約 84 美元；前一日布蘭特收 90.61 美元。胡塞宣稱襲擊沙國能源設施、荷姆茲附近傳出油輪起火，蓋過市場對 2027 年供給過剩的預期。（盤中近似值，非結算價；Yahoo Finance API 無法連線，改採媒體報價）",
+     "source": "Business Recorder",
+     "tags": [
+      "BRENT",
+      "OIL",
+      "ENERGY",
+      "HORMUZ"
+     ]
+    },
+    {
+     "severity": "warning",
+     "title": "台股 12/22 跌 853.20 點收 38,667.49 點，新台幣貶 8.8 分收 33.12 元",
+     "url": "https://www.cna.com.tw/news/afe/202612220249.aspx",
+     "summary": "加權指數 12/22 下跌 853.20 點、跌幅 2.16%，收 38,667.49 點，台積電跌 50 元收 2,145 元。美國國會通過晶片出口管制法案，加深市場對 AI 需求的疑慮，股匯同步走弱；新台幣貶 8.8 分收 33.12 元，終止連二升。（Yahoo Finance API 無法連線，改採媒體報導數字）",
+     "source": "中央社",
+     "tags": [
+      "TAIEX",
+      "TWD",
+      "TSMC",
+      "STOCK-MARKET"
+     ]
+    },
+    {
+     "severity": "warning",
+     "title": "美股 12/22 盤中晶片股領跌：那指跌約 1.4%，標普 500 跌約 0.8%",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html",
+     "summary": "晶片出口管制法案與輝達遭調降評等拖累，標普 500 在 12/22 盤中跌至約 7,292 點、那斯達克約 24,668 點，輝達跌逾 4%。前一日標普 500 收 7,349.16 點、那指收 25,017.28 點，連四漲面臨中斷。（盤中近似值，非收盤價；Yahoo Finance API 無法連線，改採媒體報價）",
+     "source": "Yahoo Finance",
+     "tags": [
+      "SP500",
+      "NASDAQ",
+      "SEMICONDUCTOR",
+      "STOCK-MARKET"
+     ]
+    }
+   ]
+  }
+ ]
+}

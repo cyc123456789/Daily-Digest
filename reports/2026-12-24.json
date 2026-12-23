@@ -1,0 +1,233 @@
+{
+ "date": "2026-12-24",
+ "focus": "共軍連兩日戰備警巡，12/23 共機 22 架次、18 架次越中線；美晶片管制衝擊，台股重挫 1,396 點",
+ "sections": [
+  {
+   "id": "cyber",
+   "items": [
+    {
+     "severity": "critical",
+     "title": "Movable Type 漏洞 CVE-2026-125615、CVE-2026-144980 遭在野利用，CISA 12/23 列入 KEV",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+     "summary": "CISA 12/23 新增 4 筆 KEV，其中兩筆為 Six Apart 的 CMS Movable Type：CVE-2026-125615 可經安裝精靈 mt-wizard.cgi 免登入執行系統指令（CVSS 9.8），CVE-2026-144980 可經 Data API 取得非公開資訊。原廠 12/22 釋出 9.3.3、9.0.13、8.8.9 及 Premium 9.3.3、9.0.13、2.21，已裝 12/1 修正版者仍須再更新。衍生產品 PowerCMS 也受 CVE-2026-125615 影響。（KEV 原始清單無法連線，內容依搜尋結果整理）",
+     "source": "CISA",
+     "tags": [
+      "CISA-KEV",
+      "EXPLOITED",
+      "CVE-2026-125615",
+      "RCE"
+     ]
+    },
+    {
+     "severity": "high",
+     "title": "Quantum CatDV Server 零日漏洞 CVE-2026-156441 遭利用，免登入即可建立管理員帳號",
+     "url": "https://securityonline.info/catdv-zero-day-cve-2026-156441-exploited/",
+     "summary": "媒體資產管理系統 CatDV Server 10.8.1 之前所有版本受影響，攻擊者可未經驗證建立管理員帳號（CVSS 9.1），Quantum 證實有一家使用 10.8.0 的客戶遭入侵。同批的 SQL 注入漏洞 CVE-2026-156442 也在 12/23 一併列入 CISA KEV。請升級至 10.8.1，並檢查是否有不明管理員帳號、限制對外連線。",
+     "source": "Quantum（經 SecurityOnline 轉述）",
+     "tags": [
+      "CISA-KEV",
+      "ZERO-DAY",
+      "CVE-2026-156441",
+      "AUTH-BYPASS"
+     ]
+    },
+    {
+     "severity": "high",
+     "title": "後續｜ServiceNow AI Platform 漏洞 CVE-2026-138442 列入 KEV，CISA 限聯邦機關 12/25 前修補",
+     "url": "https://infosecurity-magazine.com/news/cisa-christmas-deadline-servicenow",
+     "summary": "這個沙箱逃逸漏洞（CVSS v4 9.3）可讓未登入者執行程式碼，ServiceNow 稱修補前已出現有限度利用。CISA 12/22 將其列入 KEV，並訂下耶誕節當天的修補期限。自行架設的執行個體若尚未更新，應立即套用原廠修補。",
+     "source": "CISA、ServiceNow（經 Infosecurity Magazine 轉述）",
+     "tags": [
+      "SERVICENOW",
+      "CISA-KEV",
+      "CVE-2026-138442",
+      "EXPLOITED"
+     ]
+    },
+    {
+     "severity": "high",
+     "title": "Keycloak 身分驗證繞過漏洞 CVE-2026-127227 疑遭利用，可接管他人帳號",
+     "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+     "summary": "漏洞（CVSS 9.6）出在身分仲介（identity brokering）登入流程，已有公開 PoC；資安事件應變人員正調查疑似攻擊，但截至 12/22 Keycloak 與 Red Hat 都未證實有客戶受害。已知 26.8.2 受影響，其他上游版本範圍未完整公布。請升級至 26.8.3，或 Red Hat 版 26.4.19、26.6.10 及 RH-SSO 7.6.15；目前沒有官方緩解措施。",
+     "source": "資安事件應變人員（經 BleepingComputer 轉述）",
+     "tags": [
+      "KEYCLOAK",
+      "CVE-2026-127227",
+      "AUTH-BYPASS",
+      "PATCH"
+     ]
+    },
+    {
+     "severity": "warning",
+     "title": "後續｜Yotpo 遭駭波及逾 90 個品牌，SteelSeries、Casio 等通知客戶資料外洩",
+     "url": "https://www.sbs.com.au/news/article/what-is-yotpo-australia-data-breaches/l9n34vacd",
+     "summary": "電商評論與會員服務商 Yotpo 稱 12/10 發現未經授權存取，IKEA、Barnes & Noble、David Jones、SteelSeries 等品牌陸續受影響，總受害人數仍不明。SteelSeries 外洩的是姓名、電子郵件、電話與訂單資訊，各品牌情況不同。這是供應商端事件，沒有版本可修補；曾在這些品牌購物者應提防冒名訂單的釣魚信。",
+     "source": "SBS News",
+     "tags": [
+      "DATA-BREACH",
+      "SUPPLY-CHAIN",
+      "PHISHING"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "taiwan",
+   "items": [
+    {
+     "severity": "warning",
+     "title": "共軍連兩日「聯合戰備警巡」：12/23 偵獲共機 22 架次、18 架次越中線",
+     "url": "https://www.cna.com.tw/news/aipl/202612230276.aspx",
+     "summary": "國防部表示，12/23 中午 12 時 15 分起陸續偵獲殲-10、蘇愷-30、空警-500、運油-20 及無人機等共機 22 架次，其中 18 架次逾越中線，進入北部、中部、西南及東部空域，配合共艦執行「聯合戰備警巡」。規模大於前一日的 14 架次、11 架次越中線。國軍以任務機、艦及岸置飛彈系統監控應處。",
+     "source": "國防部（經中央社轉述）",
+     "tags": [
+      "PLA",
+      "MND",
+      "MEDIAN-LINE",
+      "TAIWAN-STRAIT"
+     ]
+    },
+    {
+     "severity": "info",
+     "title": "國防部：12/22 至 12/23 晨偵獲共機 17 架次、14 架次越中線，共艦 6 艘",
+     "url": "https://def.ltn.com.tw/article/breakingnews/5681103",
+     "summary": "國防部統計，12/22 上午 6 時至 12/23 上午 6 時偵獲共機 17 架次，其中 14 架次逾越中線，進入北部、中部、西南及東部空域，另有共艦 6 艘。前一日為 9 架次。這個時段涵蓋 12/22 的戰備警巡，不含 12/23 中午後的 22 架次。（國防部網站無法連線，數字採媒體轉載）",
+     "source": "國防部（經自由時報轉述）",
+     "tags": [
+      "MND",
+      "PLA",
+      "ADIZ",
+      "TAIWAN-STRAIT"
+     ]
+    },
+    {
+     "severity": "medium",
+     "title": "北京擴大平潭免稅政策、2027 年元旦上路，陸委會籲台商警惕投資風險",
+     "url": "https://www.cna.com.tw/news/acn/202612230317.aspx",
+     "summary": "中國財政部等部門公布平潭綜合實驗區貨物進出口稅收新規，擴大免稅範圍，2027 年 1 月 1 日起實施，國台辦 12/23 在記者會上宣布。陸委會指這仍是以「同等待遇、經濟利益」吸引台灣資金、技術與人才，提醒台商留意赴陸投資風險。",
+     "source": "中央社",
+     "tags": [
+      "CROSS-STRAIT",
+      "MAC",
+      "CHINA",
+      "TAIWAN"
+     ]
+    },
+    {
+     "severity": "medium",
+     "title": "前國台辦副主任：北京把停滯的 140 億美元對台軍售視為美方誠意的試金石",
+     "url": "https://www.scmp.com/news/china/politics/article/3378796/beijing-sees-stalled-us14b-taiwan-arms-sale-test-us-sincerity-former-official",
+     "summary": "前國台辦副主任孫亞夫受訪表示，北京將這筆擱置中的軍售視為檢驗華府誠意的指標，對後續發展抱持務實看法。軍售案仍待川普拍板。他並預期 2028 年台灣大選前，台海緊張可能升高。",
+     "source": "South China Morning Post",
+     "tags": [
+      "ARMS-SALE",
+      "TAIWAN",
+      "US-CHINA",
+      "TRUMP"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "geo",
+   "items": [
+    {
+     "severity": "high",
+     "title": "後續｜美國警告與伊朗敵對恐「迅速升高」，伊朗飛彈與無人機攻擊擴及巴林；川普稱暫無打擊計畫",
+     "url": "https://www.euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-",
+     "summary": "伊拉克 12/21 一起無人機攻擊造成 4 死、其中 3 人為伊朗人，伊朗歸咎美國，隨後對科威特與巴林的美方目標發動彈道飛彈與無人機攻擊。美國國務院警告，伊朗、胡塞及其他親伊朗團體可能攻擊美國海外利益。川普會晤以色列總理後表示，目前沒有對伊朗採取新行動的立即計畫。",
+     "source": "Euronews",
+     "tags": [
+      "IRAN",
+      "US-IRAN",
+      "MISSILE",
+      "TRUMP"
+     ]
+    },
+    {
+     "severity": "high",
+     "title": "後續｜路透：中國研議擴大稀土出口限制、不排除全面禁令，反制美國晶片法案",
+     "url": "https://www.cp24.com/news/world/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/",
+     "summary": "路透引述兩名知情人士報導，若美國晶片出口管制法案生效，中國將祭出更廣泛的稀土出口限制，選項包括全面禁止；北京尚未公開證實。國際能源署資料顯示，2024 年中國占磁材用稀土精煉產量 91%。",
+     "source": "Reuters（經 CP24 轉載）",
+     "tags": [
+      "RARE-EARTH",
+      "EXPORT-CONTROL",
+      "US-CHINA",
+      "AI-CHIP"
+     ]
+    },
+    {
+     "severity": "warning",
+     "title": "後續｜川普對簽署晶片管制法案態度保留，警告恐引發「大規模貿易戰」",
+     "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
+     "summary": "川普 12/22 被問到是否簽署時只說「再看看」，並警告法案可能引發大規模貿易戰、衝擊晶片股。法案已獲參眾兩院無異議或全票通過。荷蘭首相也向川普表達反對，日本經產大臣則關切出口決定權受影響。",
+     "source": "CNBC",
+     "tags": [
+      "TRUMP",
+      "EXPORT-CONTROL",
+      "AI-CHIP",
+      "CONGRESS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eco",
+   "items": [
+    {
+     "severity": "warning",
+     "title": "台股 12/23 重挫 1,396.36 點收 37,271.13 點，新台幣逆勢升 2.4 分收 33.096 元",
+     "url": "https://www.cna.com.tw/news/afe/202612230302.aspx",
+     "summary": "加權指數下跌 3.61%，連兩日合計跌逾 2,200 點，美國晶片出口管制升級與 AI 前景疑慮是主因。三大法人合計賣超 32.03 億元，外資則逆勢買超 103.9 億元，帶動新台幣升值 2.4 分。（Yahoo Finance API 無法連線，改採媒體報導數字）",
+     "source": "中央社",
+     "tags": [
+      "TAIEX",
+      "TWD",
+      "STOCK-MARKET",
+      "AI-CHIP"
+     ]
+    },
+    {
+     "severity": "warning",
+     "title": "美國 11 月核心 PCE 年增 3.4%、整體 3.8%，第三季 GDP 終值維持 4.3%，升息預期升溫",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
+     "summary": "核心 PCE 月增 0.2%、年增 3.4%，符合預期；整體 PCE 年增 3.8%，略高於預估的 3.7%。第三季 GDP 終值年增率 4.3%，與前次估計相同。聯準會目前利率為 4.00% 至 4.25%，市場押注 1 月再升息的機率約 85%。",
+     "source": "Yahoo Finance",
+     "tags": [
+      "PCE",
+      "INFLATION",
+      "FED",
+      "RATE-HIKE"
+     ]
+    },
+    {
+     "severity": "info",
+     "title": "布蘭特原油 12/23 跌約 2.6% 至 91.5 美元附近，川普稱暫無打擊伊朗計畫",
+     "url": "https://energynow.com/2026/12/oil-prices-fall-more-than-2-as-trump-eases-iran-attack-concerns-and-u-s-crude-inventories-rise/",
+     "summary": "布蘭特原油由前一日結算價 93.90 美元回落至約 91.48 美元，WTI 約 82.41 美元，連漲五日的走勢中斷。川普降低對伊朗動武的預期，加上美國原油庫存增加，壓低油價；荷姆茲與胡塞攻擊風險仍在。（近似值；Yahoo Finance API 無法連線，改採媒體報價）",
+     "source": "EnergyNow",
+     "tags": [
+      "BRENT",
+      "OIL",
+      "ENERGY",
+      "IRAN"
+     ]
+    },
+    {
+     "severity": "info",
+     "title": "美股 12/23 早盤持平，前一日那指跌 1.08%、標普 500 收 7,318.07 點",
+     "url": "https://www.washingtonpost.com/business/2026/12/23/stock-markets-ai-earnings-oil-chips/20a25220-fe92-11f1-80de-af242cb53285_story.html",
+     "summary": "美東 12/23 上午 10 時 30 分，標普 500 幾乎持平，那斯達克漲約 0.2%。12/22 標普 500 跌 0.42% 收 7,318.07 點，那指跌 1.08% 收 24,745.98 點，晶片股領跌。美股 12/24 提早收盤，12/25 休市。（盤中近似值，非收盤價；Yahoo Finance API 無法連線）",
+     "source": "The Washington Post",
+     "tags": [
+      "SP500",
+      "NASDAQ",
+      "STOCK-MARKET",
+      "SEMICONDUCTOR"
+     ]
+    }
+   ]
+  }
+ ]
+}

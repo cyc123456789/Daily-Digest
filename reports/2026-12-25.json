@@ -1,0 +1,220 @@
+{
+ "date": "2026-12-25",
+ "focus": "美中貿易休戰延長六個月至 2027/7/10，北京 12/24 證實，晶片管制法案仍待川普決定；台股反彈 769 點站回 38,000 點",
+ "sections": [
+  {
+   "id": "cyber",
+   "items": [
+    {
+     "severity": "high",
+     "title": "W3C 遭駭客從自家 HTML 檢查工具入侵約 32 小時，自架 Nu HTML Checker 須立即更新",
+     "url": "https://www.csoonline.com/article/4264889/w3cs-html-checker-checked-hackers-into-its-internal-network.html",
+     "summary": "W3C 證實攻擊者 12/19 利用 Nu HTML Checker 的遠端程式碼執行漏洞進入內部系統，帳號密碼雜湊遭複製，已重設所有帳號密碼並讓檢查服務離線。漏洞編號 GHSA-h42g-x9f9-rgvr（CVSS 9.8，尚無 CVE 編號），影響 26.12.22 以前的版本，包括 npm 套件 vnu-jar。自行架設者請升級至 26.12.22，並避免對外開放；在 W3C 沿用同組密碼的使用者也應更換。",
+     "source": "W3C（經 CSO Online 轉述）",
+     "tags": [
+      "RCE",
+      "EXPLOITED",
+      "DATA-BREACH",
+      "PATCH"
+     ]
+    },
+    {
+     "severity": "high",
+     "title": "美國 Orlando Health 醫療體系「資安事件」進入第四天，手術延後、改用紙本病歷",
+     "url": "https://www.clickorlando.com/news/local/2026/12/24/before-orlando-health-cyber-event-extortion-group-executed-data-breach-lawsuit-says/",
+     "summary": "事件 12/20 深夜至 12/21 間發生，波及電子系統與電話，部分門診與檢查延到 1 月，阿拉巴馬州的 Baptist Health 醫院也受影響。集體訴訟指勒索集團 Vortex 曾在 11/19 宣稱竊得該院資料，但院方未證實，兩事是否相關也不明。目前沒有公布入侵途徑或可修補的產品，病患應直接向院方確認看診安排，並提防冒名詐騙。",
+     "source": "ClickOrlando（WKMG）",
+     "tags": [
+      "HEALTHCARE",
+      "EXTORTION",
+      "DATA-BREACH"
+     ]
+    },
+    {
+     "severity": "high",
+     "title": "Node.js 26 的 JSON.parse 漏洞 CVE-2026-143945 可癱瘓服務，已有公開 PoC",
+     "url": "https://www.dynatrace.com/news/security-alert/node-js-26-json-parse-remote-code-execution-vulnerability-cve-2026-143945/",
+     "summary": "V8 引擎 JSON 解析器的釋放後使用漏洞（CVSS 9.8）影響 Node.js 26.0.0 至 26.15.0，22 與 24 版不受影響。單一請求就能讓服務當機的 PoC 已公開；遠端執行程式碼的攻擊程式尚未流出，Dynatrace 稱目前未接獲攻擊通報。沒有替代緩解措施，請升級至 26.15.1 並重新啟動所有 Node.js 程序。",
+     "source": "Dynatrace",
+     "tags": [
+      "NODE.JS",
+      "CVE-2026-143945",
+      "RCE",
+      "PATCH"
+     ]
+    },
+    {
+     "severity": "warning",
+     "title": "數位看板平台 Yodeck 雲端遭入侵，攻擊者向客戶螢幕派送惡意程式碼",
+     "url": "https://www.helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed/",
+     "summary": "Yodeck 證實 12/19 雲端基礎設施遭未授權存取，播放器被推送額外程式碼，外界分析指其用於挖礦與組建殭屍網路。客戶姓名、電子郵件、電話、地址與裝置位置外洩，官方稱財務資料未受影響。平台已從攻擊前備份還原；客戶應重設 Yodeck 密碼、撤換串接的第三方服務憑證，並檢查播放器所在網段。",
+     "source": "Yodeck（經 Help Net Security 轉述）",
+     "tags": [
+      "SUPPLY-CHAIN",
+      "DATA-BREACH",
+      "CRYPTO",
+      "BOTNET"
+     ]
+    },
+    {
+     "severity": "warning",
+     "title": "研究：疑中國國家級駭客接管《The Intercept》Signal 爆料帳號，冒充編輯部接觸消息來源",
+     "url": "https://www.silicon.co.uk/e-regulation/surveillance/china-intercept-hack-632755",
+     "summary": "冰島 Hewa Network 12/21 發布調查，指攻擊者取得該媒體閒置的 Signal 使用者名稱 TheIntercept.01，冒充編輯部與爆料者對話，並推測與中國國家機構有關；The Intercept 尚未獨立查證這項歸因。這是帳號名稱遭接手，並非 Signal 加密被破解，沒有版本可修補。曾聯絡舊帳號者應視為身分可能曝光，新帳號為 Theintercept_tips.01；使用 Signal 對外窗口的單位應定期確認使用者名稱仍由自己持有。",
+     "source": "Hewa Network（經 Silicon UK 轉述）",
+     "tags": [
+      "CHINA",
+      "ESPIONAGE",
+      "APT",
+      "PHISHING"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "taiwan",
+   "items": [
+    {
+     "severity": "warning",
+     "title": "中國再宣稱對台灣東部海域「專項執法」，陸委會：陸船有換班、沒離開",
+     "url": "https://udn.com/news/story/7331/9960847",
+     "summary": "中國交通運輸部 12/23 再度啟動台灣以東海域的海上交通專項執法，稱是針對日菲海域劃界談判。陸委會副主委梁文傑 12/24 證實，陸方船隻自 6 月起接力巡航，「有換班，沒有離開」，並對此表示遺憾。海巡署表示中國在該海域不享有任何主權權利，請船舶不必理會中國公務船的無線電呼叫。",
+     "source": "聯合報",
+     "tags": [
+      "COAST-GUARD",
+      "MAC",
+      "CHINA",
+      "TAIWAN"
+     ]
+    },
+    {
+     "severity": "warning",
+     "title": "國防部：12/23 至 12/24 晨偵獲共機 23 架次、19 架次越中線，共艦 6 艘、公務船 5 艘",
+     "url": "https://www.ettoday.net/news/20261224/3293998.htm",
+     "summary": "國防部統計，12/23 上午 6 時至 12/24 上午 6 時偵獲共機 23 架次，其中 19 架次逾越中線，進入北部、中部、西南及東部空域，另有共艦 6 艘、公務船 5 艘。這個時段涵蓋 12/23 的戰備警巡，與前一天公布的 22 架次大致重疊，不宜相加。國防部長顧立雄說，中國的灰色地帶襲擾與軍事恫嚇沒有放鬆跡象。（國防部網站無法連線，數字採媒體轉載）",
+     "source": "國防部（經 ETtoday 轉述）",
+     "tags": [
+      "MND",
+      "PLA",
+      "MEDIAN-LINE",
+      "TAIWAN-STRAIT"
+     ]
+    },
+    {
+     "severity": "medium",
+     "title": "北京推動恢復上海、福建居民來台旅遊，陸委會：先由觀光「小兩會」溝通",
+     "url": "https://www.cna.com.tw/news/acn/202612240302.aspx",
+     "summary": "陸委會 12/24 表示，去年 2 月已就觀光議題去函中方的海旅會，至今未獲回應，希望先由雙方觀光「小兩會」協商。同場記者會上，梁文傑也回應前國台辦副主任孫亞夫的統一後政黨說法，稱「一國兩制」是無法兌現的承諾。",
+     "source": "中央社",
+     "tags": [
+      "CROSS-STRAIT",
+      "MAC",
+      "CHINA",
+      "TAIWAN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "geo",
+   "items": [
+    {
+     "severity": "high",
+     "title": "後續｜伊朗稱荷姆茲再有四艘油輪觸雷起火，並宣稱摧毀第四艘美軍無人艇",
+     "url": "https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz",
+     "summary": "伊朗宣布，12/23 晚間至 12/24 上午有四艘「違規」油輪在荷姆茲海峽東段觸及水雷起火，稱其航線穿越禁航區；革命衛隊另宣稱摧毀一艘美軍無人艇。以上均為伊朗單方說法。伊拉克也通報三艘油輪在其水域遭無人機攻擊，總理已派員前往德黑蘭交涉。",
+     "source": "Euronews",
+     "tags": [
+      "IRAN",
+      "HORMUZ",
+      "SHIPPING",
+      "IRGC"
+     ]
+    },
+    {
+     "severity": "warning",
+     "title": "後續｜美中貿易休戰延長六個月至 2027/7/10，北京證實但警告晶片法案將招致反制",
+     "url": "https://thenextweb.com/news/us-china-trade-truce-july-2027-chip-bill",
+     "summary": "美國貿易代表葛里爾 12/23 宣布延長原訂 1/10 到期的休戰，中國商務部 12/24 證實。美方續維持較低關稅，中方續暫緩稀土出口管制並增購美國農產品。美方官員稱延長內容不含出口管制；中國外交部則警告，晶片管制法案若成真將採取「堅決反制」，川普尚未表態是否簽署。",
+     "source": "The Next Web",
+     "tags": [
+      "US-CHINA",
+      "TRUMP",
+      "EXPORT-CONTROL",
+      "RARE-EARTH"
+     ]
+    },
+    {
+     "severity": "warning",
+     "title": "後續｜智庫：中國主張可在九段線內逕行海洋科研，無須菲律賓同意",
+     "url": "https://www.manilatimes.net/2026/12/24/news/national/china-claims-research-rights-in-west-ph-sea/2496938",
+     "summary": "美國智庫「亞洲海事透明倡議」（AMTI）分析「探索二號」12 月初在呂宋北部外海的調查，認為北京主張在九段線全域、包括菲律賓專屬經濟區內都有權進行科研。中國駐菲使館稱該海域屬其管轄，因此未事先通知。AMTI 指出，其依據的歷史性權利已遭 2016 年南海仲裁否定。",
+     "source": "AMTI（經 The Manila Times 轉述）",
+     "tags": [
+      "PHILIPPINES",
+      "SOUTH-CHINA-SEA",
+      "CHINA",
+      "COAST-GUARD"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eco",
+   "items": [
+    {
+     "severity": "warning",
+     "title": "台股 12/24 反彈 768.89 點收 38,040.02 點，新台幣升 5.3 分收 33.043 元",
+     "url": "https://udn.com/news/story/7239/9960988",
+     "summary": "加權指數上漲 2.06%，收復前一日 1,396 點跌幅的一半以上，成交 5,732.27 億元；與上週五的 38,437.38 點相比，本週仍下跌約 1%。美中休戰延長與美股收紅帶動股匯雙漲，新台幣週線升值 0.19%。台股 12/25 休市。（Yahoo Finance API 無法連線，改採媒體報導數字）",
+     "source": "聯合報",
+     "tags": [
+      "TAIEX",
+      "TWD",
+      "STOCK-MARKET",
+      "US-CHINA"
+     ]
+    },
+    {
+     "severity": "info",
+     "title": "美股耶誕夜提早收盤走高：標普 500 漲 0.7% 收 7,430.93 點、那指漲 0.63%",
+     "url": "https://www.marketscreener.com/news/wall-street-ends-higher-on-christmas-eve-on-trade-optimism-megacap-gains-ce7959dbdb8df321",
+     "summary": "標普 500 上漲約 52 點，那斯達克漲 158.19 點收 25,187.15 點，道瓊漲約 0.9% 至 50,539 點附近，貿易休戰延長與大型科技股是主要推力。標普 500 全週上漲約 1.8%。美股 12/25 休市。（Yahoo Finance API 無法連線，改採媒體報導數字）",
+     "source": "Reuters（經 MarketScreener 轉載）",
+     "tags": [
+      "SP500",
+      "NASDAQ",
+      "STOCK-MARKET",
+      "US-CHINA"
+     ]
+    },
+    {
+     "severity": "info",
+     "title": "布蘭特原油 12/24 在 90 美元附近持穩，前一日收跌 3.5% 至 90.65 美元",
+     "url": "https://www.brecorder.com/news/40455143/oil-steadies-as-trump-eases-iran-fears-amid-tanker-attacks",
+     "summary": "布蘭特原油倫敦早盤約 90.61 美元，美國原油約 81.12 美元，兩者前一日跌幅都超過 3%。川普稱暫無打擊伊朗計畫，壓低風險溢價；荷姆茲與伊拉克外海的油輪攻擊則撐住油價。（盤中近似值，非結算價；Yahoo Finance API 無法連線）",
+     "source": "Reuters（經 Business Recorder 轉載）",
+     "tags": [
+      "BRENT",
+      "OIL",
+      "HORMUZ",
+      "ENERGY"
+     ]
+    },
+    {
+     "severity": "info",
+     "title": "日銀總裁植田和男：AI 影響將左右升息時機，日圓仍在 162 兌 1 美元附近",
+     "url": "https://www.fxleaders.com/news/2026/12/24/usd-jpy-forecast-dollar-tests-161-92-after-uedas-ai-speech/",
+     "summary": "植田和男 12/24 在經團連演說時，把未來升息的時機與步調連結到 AI 對經濟的影響，沒有給出下次升息時間表。日銀上週才升息至 1.5%。日圓反應有限，美元兌日圓約在 161.8 至 161.9，市場留意日本當局是否進場干預。",
+     "source": "FX Leaders",
+     "tags": [
+      "BOJ",
+      "JAPAN",
+      "RATE-HIKE",
+      "AI"
+     ]
+    }
+   ]
+  }
+ ]
+}

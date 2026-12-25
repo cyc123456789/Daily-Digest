@@ -1,0 +1,176 @@
+{
+ "date": "2026-12-26",
+ "focus": "川普表態將簽署 AI 晶片出口管制法案，中國警告全球供應鏈恐陷「混亂」；Coinbase 耶誕節遭利用入金漏洞盜走公司資金",
+ "sections": [
+  {
+   "id": "cyber",
+   "items": [
+    {
+     "severity": "critical",
+     "title": "Trellix HX 端點防護主控台三個漏洞遭零日攻擊，最嚴重的 CVE-2026-13403 為 CVSS 10.0",
+     "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+     "summary": "Trellix 證實對外開放的 HX 設備遭零日攻擊；CVE-2026-13403 可免登入執行系統指令，另兩個是驗證繞過漏洞 CVE-2026-107101、CVE-2026-107105，三者都已列入歐盟 KEV。HX Console 10.0.5 以前版本受影響，原廠 12/12 起只對連線中的設備自動派送修補。請確認 HX Primary 的 Security Content 已達 999.108／999.208 以上，離線設備須手動更新，並將管理介面撤離網際網路。（依搜尋結果整理，未能開啟原廠公告）",
+     "source": "Trellix（經 The Hacker News 轉述）",
+     "tags": [
+      "EXPLOITED",
+      "ZERO-DAY",
+      "CVE-2026-13403",
+      "AUTH-BYPASS"
+     ]
+    },
+    {
+     "severity": "high",
+     "title": "Coinbase 耶誕節遭利用入金處理漏洞盜走公司資金，鏈上追蹤估約 8,000 萬美元",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+     "summary": "Coinbase 資安長證實，攻擊者利用入金處理程序的漏洞取走「少量」公司資金，漏洞已修補，系統、帳戶與客戶資金未受影響。鏈上分析者估計流出約 8,000 萬至 8,600 萬美元，多為 USDC，但 Coinbase 未公布金額，也未證實這些提領與漏洞有關。這是平台端問題，用戶不需更新任何產品，但應提防假冒客服或退款的釣魚訊息。",
+     "source": "Coinbase（經 The Hacker News 轉述）",
+     "tags": [
+      "CRYPTO",
+      "EXPLOITED",
+      "FINANCE"
+     ]
+    },
+    {
+     "severity": "high",
+     "title": "ScyllaDB Cloud 遭零日漏洞入侵，11 家客戶資料與私有原始碼外洩",
+     "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+     "summary": "攻擊者 12/16 至 12/19 間先利用零日漏洞，再以取得的憑證進入開發、CI/CD 與正式環境，讀取部分客戶叢集資料並複製私有原始碼。ScyllaDB 已通知 11 家受影響客戶，稱未發現資料遭竄改，自行架設的 Enterprise 與開源版不受波及。雲端版客戶應輪換資料庫與雲端帳號憑證，並檢查防火牆規則是否有不明變更。",
+     "source": "ScyllaDB（經 SecurityWeek 轉述）",
+     "tags": [
+      "DATA-BREACH",
+      "ZERO-DAY",
+      "SUPPLY-CHAIN"
+     ]
+    },
+    {
+     "severity": "warning",
+     "title": "勒索集團 Emperador 以自製工具 SystemKiller 關閉逾 30 家廠商的防護軟體",
+     "url": "https://cyberscoop.com/systemkiller-byovd-tool-emperador-ransomware-symantec/",
+     "summary": "Symantec 12/9 報告指出，SystemKiller 會載入微軟簽章的 Defender 舊驅動程式 KSLDriver.sys，藉此終止 Microsoft Defender、CrowdStrike、SentinelOne 等防護程序，已在三起入侵中發現。這是濫用合法驅動程式（BYOVD），並非單一產品漏洞，沒有對應的版本修補。建議啟用易受攻擊驅動程式封鎖清單、監控該驅動程式載入，並對端點防護突然離線設定告警。",
+     "source": "Symantec（經 CyberScoop 轉述）",
+     "tags": [
+      "RANSOMWARE",
+      "WINDOWS",
+      "MICROSOFT"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "taiwan",
+   "items": [
+    {
+     "severity": "warning",
+     "title": "中國海警 4 艘船平安夜編隊闖入金門限制水域，海巡併航驅離",
+     "url": "https://www.cna.com.tw/news/acn/202612240299.aspx",
+     "summary": "海巡署表示，中國海警 14531、14533、14606、14608 四艘船 12/24 下午分兩組，自料羅南方與大帽山西南方進入金門限制水域。海巡派艇一對一併航監控並廣播要求離開，對方於下午 4 時 53 分全數航出。12/4 與 12/8 也各有一次四船編隊進入。",
+     "source": "中央社",
+     "tags": [
+      "COAST-GUARD",
+      "CHINA",
+      "TAIWAN"
+     ]
+    },
+    {
+     "severity": "info",
+     "title": "國防部：12/24 至 12/25 晨偵獲共機 7 架次、全數越中線，共艦 8 艘、公務船 5 艘",
+     "url": "https://news.ebc.net.tw/news/politics/587437",
+     "summary": "國防部統計，12/24 上午 6 時至 12/25 上午 6 時偵獲共機 7 架次，全數逾越中線進入西南空域，另有共艦 8 艘、公務船 5 艘。架次比前一日的 23 架次明顯減少，共艦則由 6 艘增為 8 艘。（國防部網站無法連線，數字採媒體轉載）",
+     "source": "國防部（經東森新聞轉述）",
+     "tags": [
+      "MND",
+      "PLA",
+      "MEDIAN-LINE",
+      "TAIWAN-STRAIT"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "geo",
+   "items": [
+    {
+     "severity": "high",
+     "title": "後續｜伊朗稱再有兩艘油輪在荷姆茲觸雷起火，川普宣稱美國已控制海峽與伊朗石油",
+     "url": "https://www.iranintl.com/en/202612257530",
+     "summary": "伊朗革命衛隊海軍 12/25 稱，兩艘油輪分別在荷姆茲海峽東段與加南島以北觸雷起火；美國財政部長貝森特駁斥觸雷說法是謊言，雙方說法均未獲獨立證實。英國海事機構 UKMTO 12/24 另通報阿曼外海油輪遇襲，印度官員稱 3 名印度船員受傷、2 人失蹤。川普則警告德黑蘭要「守規矩」。",
+     "source": "Iran International",
+     "tags": [
+      "IRAN",
+      "HORMUZ",
+      "SHIPPING",
+      "IRGC"
+     ]
+    },
+    {
+     "severity": "warning",
+     "title": "後續｜川普表態將簽署晶片出口管制法案，中國指美國把貿易「武器化」",
+     "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill",
+     "summary": "川普向 NBC 表示不會否決《2026 年出口管制現代化法》，送達後很快會簽署；截至截稿未見已簽署的消息。法案將維持禁止 Nvidia Blackwell 等級晶片輸中至少 18 個月。中國商務部警告，法案若實施將使全球產業鏈與供應鏈陷入嚴重中斷與混亂，並稱會堅決反制，但未說明具體措施。",
+     "source": "Al Jazeera",
+     "tags": [
+      "US-CHINA",
+      "EXPORT-CONTROL",
+      "AI-CHIP",
+      "TRUMP"
+     ]
+    },
+    {
+     "severity": "warning",
+     "title": "俄烏耶誕停火第二天互控違規，未見大規模空襲",
+     "url": "https://meduza.io/en/feature/2026/12/25/the-christmas-ceasefire-enters-its-second-day-russia-and-ukraine-accuse-each-other-of-violations-but-there-have-been-no-large-scale-strikes",
+     "summary": "美國斡旋的停火效期到 12/25 深夜為止，Meduza 報導雙方互控違規，但沒有大規模打擊；Euronews 則報導前線仍有平民傷亡。這是年節期間三段停火的第一段，後兩段預定在 12/31 至 1/1、1/6 至 1/7。普丁稱未收到把三段合併為連續停火的提議。",
+     "source": "Meduza",
+     "tags": [
+      "RUSSIA",
+      "UKRAINE",
+      "DIPLOMACY"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eco",
+   "items": [
+    {
+     "severity": "warning",
+     "title": "日本內閣通過 151.7 兆日圓 2027 年度預算案創新高，年增 24%",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-25/japan-s-cabinet-approves-record-937-billion-budget-for-fy2027",
+     "summary": "預算案約合 9,370 億美元，稅收估達創紀錄的 99.8 兆日圓，新發國債控制在 39.5 兆日圓。媒體報導防衛支出約 13.39 兆日圓、償債費用約 34.7 兆日圓，兩者持續推升支出。預算案仍須送國會審議。",
+     "source": "Bloomberg",
+     "tags": [
+      "JAPAN",
+      "DEFENSE-BUDGET",
+      "INFLATION"
+     ]
+    },
+    {
+     "severity": "info",
+     "title": "布蘭特原油 12/24 收 90.80 美元、短週上漲 0.9%，阿曼外海油輪遇襲撐盤",
+     "url": "https://www.nationthailand.com/news/world/40075037",
+     "summary": "布蘭特 2 月期貨上漲 0.17% 收 90.80 美元，美國原油全週則下跌約 0.4%。川普稱暫無對伊朗的立即軍事行動，抵銷了油輪遇襲帶來的部分漲勢。（Yahoo Finance API 無法連線，採媒體報導數字）",
+     "source": "The Nation Thailand",
+     "tags": [
+      "BRENT",
+      "OIL",
+      "ENERGY",
+      "HORMUZ"
+     ]
+    },
+    {
+     "severity": "info",
+     "title": "亞股耶誕節清淡走低：日經跌約 0.6%、上證跌約 0.8%，台股與美股休市",
+     "url": "https://www.clickondetroit.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/",
+     "summary": "日經 225 指數約 60,245 點，上證綜指約 3,557 點，美元兌日圓約 161.8。台股 12/25 休市，前一交易日收 38,040.02 點，新台幣收 33.043 元；標普 500 指數 12/24 收 7,430.93 點。（Yahoo Finance API 無法連線，日股與陸股為媒體報導近似值）",
+     "source": "AP（經 ClickOnDetroit 轉載）",
+     "tags": [
+      "STOCK-MARKET",
+      "JAPAN",
+      "CHINA",
+      "TAIEX"
+     ]
+    }
+   ]
+  }
+ ]
+}

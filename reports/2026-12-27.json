@@ -1,0 +1,214 @@
+{
+ "date": "2026-12-27",
+ "focus": "耶誕停火剛結束，俄軍即以飛彈與無人機空襲基輔，釀 1 死 13 傷；中國宣布結束台灣東部海域四天「專項執法」",
+ "sections": [
+  {
+   "id": "cyber",
+   "items": [
+    {
+     "severity": "high",
+     "title": "日本 Mynaportal 電子申請系統遭入侵，約 30 萬人個資恐外洩，部分含個人編號與銀行帳號",
+     "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news090.html",
+     "summary": "日本數位廳 12/25 公布，經 Mynaportal 使用的電子申請系統與法人設立一站式服務遭未授權存取，約 30 萬人的姓名、地址等資料可能外洩，其中約 9,000 人涉及個人編號、約 1.1 萬人涉及銀行帳號。受影響的主要是申請到一半中斷的資料，Mynaportal 本體與健保證功能不在範圍內。兩項服務已於 12/19 停用，入侵原因仍在調查；曾使用者應提防冒名郵件與釣魚。",
+     "source": "日本數位廳（經 ITmedia 轉述）",
+     "tags": [
+      "DATA-BREACH",
+      "JAPAN",
+      "GOVERNMENT",
+      "PHISHING"
+     ]
+    },
+    {
+     "severity": "high",
+     "title": "義大利支付集團 Nexi 遭駭，約 4.2 萬筆交易卡片資料外洩、少數含 CVV",
+     "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+     "summary": "Nexi 於 12/10 發現系統遭入侵，約 4.2 萬筆交易的卡片資料被竊，其中少數包含 CVV，確切數量未公布。Nexi 表示強身分驗證可阻擋受保護的交易，並已通報卡組織、義大利個資主管機關與受影響客戶。持卡人應核對帳單，發現不明扣款立即向發卡銀行回報。",
+     "source": "Nexi（經 The Hacker News 轉述）",
+     "tags": [
+      "DATA-BREACH",
+      "FINANCE",
+      "EUROPE"
+     ]
+    },
+    {
+     "severity": "warning",
+     "title": "東京瓦斯設施服務公司委外雲端遭勒索軟體攻擊，約 65.5 萬筆個資恐外洩",
+     "url": "https://www.sbbit.jp/article/cont1/189723",
+     "summary": "東京瓦斯設施服務公司（TGFS）12/25 公布，電話客服代辦業務使用的 MIT System 研究所雲端服務遭勒索軟體攻擊，約 65 萬筆客戶資料與 5,000 筆員工資料可能外洩。外洩範圍不含銀行帳戶、信用卡，以及家用瓦斯與電力契約資料。使用同一服務商的企業應確認自身資料是否受影響，並盤點委外廠商的存取範圍。",
+     "source": "東京瓦斯設施服務公司（經 ビジネス+IT 轉述）",
+     "tags": [
+      "RANSOMWARE",
+      "DATA-BREACH",
+      "SUPPLY-CHAIN",
+      "JAPAN"
+     ]
+    },
+    {
+     "severity": "warning",
+     "title": "俄語攻擊者用 AI 滲透工具挾持 5 個遊戲與軟體下載站，散布 Windows 惡意程式",
+     "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+     "summary": "Censys 發現攻擊者以 AI 滲透測試工具 PentestCode 入侵 Vimm's Lair、MyRealGames、Ziperto、Windows10Download 與 ETS2World，把下載連結換成遠端控制惡意程式，整波行動共鎖定 36 個網域。惡意程式會設定 Microsoft Defender 排除項目，並把自己標為關鍵程序以阻礙移除。這不是單一產品漏洞，沒有對應修補；近期從這些網站下載過檔案的 Windows 使用者，應查找 setup-instaler.exe、檢查 Defender 排除清單並完整掃描。",
+     "source": "Censys（經 The Hacker News 轉述）",
+     "tags": [
+      "AI",
+      "SUPPLY-CHAIN",
+      "WINDOWS"
+     ]
+    },
+    {
+     "severity": "medium",
+     "title": "Apache Syncope 遠端程式碼執行漏洞 CVE-2026-127107，4.1 版用戶應升級至 4.1.5",
+     "url": "https://www.cve.org/CVERecord?id=CVE-2026-127107",
+     "summary": "身分管理平台 Apache Syncope 的 Flowable BPMN 擴充元件未隔離運算式，管理者匯入並啟動惡意流程定義時，可在伺服器上執行任意程式碼。受影響版本為 4.0.0-M0 至 4.0.9、4.1.0-M0 至 4.1.4，官方建議升級至 4.1.5。第三方評為 CVSS 9.8，Apache 自評則為中度，目前沒有已知的在野利用；升級前應限制 BPMN 匯入 API 的存取，且不匯入來源不明的流程。",
+     "source": "CVE.org／Apache",
+     "tags": [
+      "CVE-2026-127107",
+      "RCE",
+      "PATCH"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "taiwan",
+   "items": [
+    {
+     "severity": "warning",
+     "title": "後續｜中國宣布結束台灣東部海域四天「專項執法」，海巡署：全程監控、廣播反制",
+     "url": "https://newtalk.tw/news/view/2026-12-26/1078906",
+     "summary": "中國交通運輸部 12/26 宣布，12/23 起的第二次「台灣島以東海域海上交通專項執法」結束，稱總航程 1,075 浬、點驗過往船舶 205 艘次。海巡署表示，3 艘中國公務船企圖干擾商貨輪，我方艦艇全程監控並以中英文廣播反制，對方未進入限制水域。海巡署批評，此舉意在營造擁有「管轄權」的假象。",
+     "source": "Newtalk 新聞",
+     "tags": [
+      "TAIWAN",
+      "CHINA",
+      "COAST-GUARD",
+      "TAIWAN-STRAIT"
+     ]
+    },
+    {
+     "severity": "info",
+     "title": "國防部：截至 12/26 晨 6 時偵獲共機 1 架次、共艦 5 艘、公務船 4 艘",
+     "url": "https://news.pchome.com.tw/politics/mna/20261226/index-79824680015076230001.html",
+     "summary": "國防部 12/26 公布，截至上午 6 時在台海周邊偵獲共機 1 架次、共艦 5 艘與公務船 4 艘，共機數較前一日的 7 架次減少。國軍以任務機、艦艇與岸置飛彈系統監控應處。（國防部網站無法連線，採軍聞社報導數字；該架次是否越中線未能查證）",
+     "source": "軍聞社（經 PChome 新聞轉載）",
+     "tags": [
+      "TAIWAN",
+      "PLA",
+      "MND",
+      "TAIWAN-STRAIT"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "geo",
+   "items": [
+    {
+     "severity": "high",
+     "title": "後續｜耶誕停火剛結束，俄軍即以飛彈與無人機空襲基輔，釀 1 死 13 傷",
+     "url": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
+     "summary": "美國斡旋的 48 小時耶誕停火到期後約一小時，俄軍攻擊基輔，烏克蘭官員稱 1 人死亡、13 人受傷，部分地區停水。烏克蘭空軍表示，俄軍當晚動用彈道飛彈與 73 架無人機。克里姆林宮先前已拒絕延長停火；依協議，12/31 至 1/2 與 1/6 至 1/8 還有兩段假期停火。",
+     "source": "CNBC",
+     "tags": [
+      "RUSSIA",
+      "UKRAINE",
+      "MISSILE",
+      "DRONE"
+     ]
+    },
+    {
+     "severity": "high",
+     "title": "葉門拉斯伊薩港卸油船遭空襲，胡塞稱 2 死 10 傷；沙國朱拜勒外海油輪同日中彈",
+     "url": "https://www.jpost.com/middle-east/article-919365",
+     "summary": "胡塞媒體稱，12/25 一艘在拉斯伊薩港卸油的船隻遭空襲，2 人死亡、10 人受傷，並指控沙烏地阿拉伯所為；沙國領導的聯軍否認以港口平民為目標。同日英國海事貿易行動辦公室（UKMTO）通報，一艘油輪在朱拜勒東北 66 浬處遭不明投射物擊中，火勢已撲滅、船員平安。目前沒有證據顯示兩起事件相關。",
+     "source": "The Jerusalem Post",
+     "tags": [
+      "HOUTHI",
+      "SAUDI-ARABIA",
+      "SHIPPING",
+      "OIL"
+     ]
+    },
+    {
+     "severity": "warning",
+     "title": "後續｜中國統一稀土配額罰則：超額逾 30% 可勒令停產，為反制美晶片法案鋪路",
+     "url": "https://www.tomshardware.com/tech-industry/semiconductors/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-violators-as-it-girds-for-retaliation-against-us-chip-curbs-miit-standardizes-penalties-nationwide-to-curb-off-channel-supply",
+     "summary": "中國工信部訂出全國一致的稀土配額違規罰則，超出配額 30% 以上的企業可能被勒令停產，部分違規可處不法所得 5 至 10 倍罰款。此舉收緊配額外供應，時間點正值川普表態將簽署晶片出口管制法案。路透先前報導，北京正研議擴大稀土出口限制，不排除全面禁令。",
+     "source": "Tom's Hardware",
+     "tags": [
+      "CHINA",
+      "RARE-EARTH",
+      "EXPORT-CONTROL",
+      "US-CHINA"
+     ]
+    },
+    {
+     "severity": "info",
+     "title": "日韓外長首度通話，將合作推動明年 1 月領袖峰會",
+     "url": "https://www.koreatimes.co.kr/foreignaffairs/20261225/new-fm-lim-holds-1st-call-with-japanese-counterpart-eyes-january-summit",
+     "summary": "日本外務大臣茂木敏充 12/25 與韓國新任外長通話約 20 分鐘，雙方同意合作促成 1 月的雙邊峰會。韓國日前才就日本新版安保文件中的獨島（日稱竹島）主權主張提出抗議。",
+     "source": "The Korea Times",
+     "tags": [
+      "JAPAN",
+      "SOUTH-KOREA",
+      "DIPLOMACY"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eco",
+   "items": [
+    {
+     "severity": "warning",
+     "title": "聯準會 12 月會議紀錄 12/30 公布，市場尋找 2027 年續升息線索",
+     "url": "https://finance.yahoo.com/economy/policy/articles/investors-eye-fed-minutes-close-100330836.html",
+     "summary": "聯準會在 12/8 至 12/9 的會議升息，並暗示 2027 年可能再升，會議紀錄成為年末最後一週的焦點。美股 1/1 休市，假期交投清淡，消息面容易放大波動。標普 500 指數 12/24 收 7,430.93 點。（Yahoo Finance API 無法連線，採媒體報導數字）",
+     "source": "Reuters（經 Yahoo Finance 轉載）",
+     "tags": [
+      "FED",
+      "RATE-HIKE",
+      "STOCK-MARKET",
+      "SP500"
+     ]
+    },
+    {
+     "severity": "info",
+     "title": "台股 12/31 封關：今年已漲 9,076 點，創最大單年漲點，外資賣超 3.4 兆元也創紀錄",
+     "url": "https://udn.com/news/story/7251/9963969",
+     "summary": "加權指數 12/24 收 38,040.02 點，今年累計上漲 9,076 點，法人評估短線破底機會不高，年底前有機會再挑戰 4 萬點。外資今年賣超約 3.4 兆元，為歷年最大，買盤主要靠投信與散戶支撐。升息、美債與美國晶片法案是主要變數。（Yahoo Finance API 無法連線，採媒體報導數字）",
+     "source": "聯合新聞網",
+     "tags": [
+      "TAIEX",
+      "TAIWAN",
+      "STOCK-MARKET"
+     ]
+    },
+    {
+     "severity": "info",
+     "title": "新台幣今年貶值 4.86%，匯銀估封關前在 32.8 至 33.2 元震盪",
+     "url": "https://money.udn.com/money/story/5616/9963972",
+     "summary": "新台幣 12/24 收 33.043 元，匯銀認為外資回補台股可望支撐匯價，封關前有機會回到 32 元字頭。今年前 11 月外資累計匯出 1,155 億美元，創歷史新高，是主要貶值壓力。（Yahoo Finance API 無法連線，採媒體報導數字）",
+     "source": "經濟日報",
+     "tags": [
+      "TWD",
+      "FOREX",
+      "TAIWAN"
+     ]
+    },
+    {
+     "severity": "info",
+     "title": "布蘭特原油近月換約：3 月期貨 12/24 收 87.80 美元，西德州收 80.69 美元",
+     "url": "https://www.newsquawk.com/headlines/crude-wrap-wti-g7-settles-usd-022-lower-at-usd-8069bbl",
+     "summary": "布蘭特 3 月期貨 12/24 收每桶 87.80 美元，西德州 2 月期貨下跌 0.22 美元，收 80.69 美元。昨日本站所列的 90.80 美元為 2 月期貨，兩者合約月份不同，不能直接比較漲跌。耶誕節後市場將關注荷姆茲海峽與沙國外海的油輪攻擊。（Yahoo Finance API 無法連線，採媒體報導數字）",
+     "source": "Newsquawk",
+     "tags": [
+      "BRENT",
+      "OIL",
+      "ENERGY"
+     ]
+    }
+   ]
+  }
+ ]
+}

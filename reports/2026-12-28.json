@@ -1,0 +1,214 @@
+{
+ "date": "2026-12-28",
+ "focus": "PaperCut NG/MF 零日漏洞遭鎖定攻擊，修補預計台灣時間 12/29 上午 7 時釋出，在此之前應立即阻斷伺服器對外連線",
+ "sections": [
+  {
+   "id": "cyber",
+   "items": [
+    {
+     "severity": "critical",
+     "title": "PaperCut NG/MF 列印管理伺服器遭零日攻擊，修補預計台灣時間 12/29 上午 7 時釋出",
+     "url": "https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities",
+     "summary": "PaperCut 12/24 證實，可從網際網路連上的 NG/MF 伺服器正遭鎖定攻擊，手法為疑似 AI 產生的多步驟漏洞鏈，CVE 編號尚未公布。受影響的是 26.0.7 以前與 25.0.14 以前版本，24 版以前也受影響但不會有修補，須升級至 26 版；PaperCut Hive 不受影響。26.0.8 與 25.0.15 預計 12/28 23:00 UTC 釋出，在此之前應立即阻斷伺服器對外連線，並檢查異常帳號、陌生外掛與日誌竄改。",
+     "source": "PaperCut（經 Tenable 轉述）",
+     "tags": [
+      "PAPERCUT",
+      "ZERO-DAY",
+      "EXPLOITED",
+      "AI"
+     ]
+    },
+    {
+     "severity": "high",
+     "title": "Google 發現 Linux 排程工具 anacron 遭植入後門近一年，波及 Ubuntu 26.10、Kali 與 Debian 測試版",
+     "url": "https://www.tenable.com/blog/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor",
+     "summary": "後門編號 CVE-2026-159651，存在於 anacron 2.3-46 至 2.3-53，程式碼自 2025 年 12 月起混入。Debian 12、13 與 Ubuntu LTS 不受影響；Debian testing／unstable、Kali rolling 與 Ubuntu 26.10 受影響。Debian 修補版為 2.3-53.1，Ubuntu 26.10 為 2.3-50ubuntu1.1，但各來源對 Ubuntu 與 Kali 的上架進度說法不一，請用 dpkg -l anacron 確認實際版本後更新。",
+     "source": "Google（經 Tenable 轉述）",
+     "tags": [
+      "CVE-2026-159651",
+      "BACKDOOR",
+      "LINUX",
+      "SUPPLY-CHAIN"
+     ]
+    },
+    {
+     "severity": "high",
+     "title": "資料庫管理工具 Adminer 修補免登入遠端程式碼執行漏洞，官方 Docker 映像檔仍是舊版",
+     "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+     "summary": "漏洞編號 GHSA-ppcf-545x-q33p，位於 PostgreSQL 連線路徑，維護者評為 9.8 分，影響 6.3.3 以前所有版本，已在 6.3.4 修正。公告附有可用的 PoC，目前沒有公開的實際攻擊通報。報導當時官方 Docker 映像檔 latest 標籤仍指向有漏洞的 6.3.2，容器用戶應自行以 6.3.4 建置並重建容器，同時避免將 Adminer 暴露在公網。",
+     "source": "Adminer（經 The Hacker News 轉述）",
+     "tags": [
+      "RCE",
+      "PHP",
+      "DOCKER",
+      "PATCH"
+     ]
+    },
+    {
+     "severity": "warning",
+     "title": "台灣記憶體 IC 廠晶豪科證實遭駭，部分資料外洩",
+     "url": "https://ec.ltn.com.tw/article/breakingnews/5684563",
+     "summary": "晶豪科（3006）12/26 發布重大訊息，表示駭客組織在暗網宣稱取得資料，公司查證後確認部分資料外洩，內容與影響程度仍在釐清。公司已隔離受影響系統、管制帳號存取並啟動備援，稱營運正常、對財務業務無重大影響。入侵途徑與受影響產品未公開，往來廠商宜提防冒名郵件，並檢查與該公司共用的帳號和連線。",
+     "source": "晶豪科重大訊息（經自由財經轉述）",
+     "tags": [
+      "DATA-BREACH",
+      "TAIWAN",
+      "SEMICONDUCTOR"
+     ]
+    },
+    {
+     "severity": "warning",
+     "title": "加拿大電信商 Rogers 內部系統遭入侵，部分網路與電視用戶個資恐外洩",
+     "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+     "summary": "Rogers 於 12/20 發現第三方未經授權存取一套客服人員使用的內部系統，影響安大略、紐布朗斯維克與紐芬蘭及拉布拉多省部分用戶，人數未公布。可能外洩的資料包括姓名、地址、電子郵件、電話與帳戶號碼；公司稱信用卡號、生日與密碼未受影響。用戶應提防冒充 Rogers 的釣魚郵件與電話。",
+     "source": "Rogers（經 BleepingComputer 轉述）",
+     "tags": [
+      "DATA-BREACH",
+      "CANADA",
+      "PHISHING"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "taiwan",
+   "items": [
+    {
+     "severity": "warning",
+     "title": "澎湖漁翁島海灘發現疑似中國製水下無人載具，長約 5 公尺、重約 1 噸",
+     "url": "https://focustaiwan.tw/society/202612270013",
+     "summary": "海巡署竹灣安檢所人員 12/27 清晨約 6 時巡邏時，在漁翁島遊客中心附近海灘發現一具橘色流線型載具，外殼印有「天和防務」字樣。該名稱指向西安的上市公司天和防務，主力為偵察與指揮系統。載具已送往台北檢驗，來源與用途尚無官方結論。",
+     "source": "Focus Taiwan",
+     "tags": [
+      "TAIWAN",
+      "CHINA",
+      "DRONE",
+      "COAST-GUARD"
+     ]
+    },
+    {
+     "severity": "warning",
+     "title": "後續｜外交部譴責中國公務船在台灣東部海域廣播呼叫兩艘商船，籲停止灰色地帶侵擾",
+     "url": "https://www.cna.com.tw/news/aipl/202612270072.aspx",
+     "summary": "外交部 12/27 表示，台灣管轄東部海域逾 70 年，中方行動違反國際公約並破壞區域安全。海巡署資料顯示，「海巡01」、「海巡06」與「東海救113」12/25 在東部限制水域外北航，「海巡06」先後呼叫兩艘商貨輪。海巡署新北艦以中英文廣播反制，提醒商船照常航行、不必回應。",
+     "source": "中央社",
+     "tags": [
+      "TAIWAN",
+      "CHINA",
+      "COAST-GUARD",
+      "SHIPPING"
+     ]
+    },
+    {
+     "severity": "info",
+     "title": "國防部：12/26 至 12/27 晨未偵獲共機，共艦 5 艘、公務船 3 艘",
+     "url": "https://def.ltn.com.tw/article/breakingnews/5684816",
+     "summary": "國防部公布，12/26 上午 6 時至 12/27 上午 6 時偵獲共機 0 架次，因此沒有越中線情況，另有共艦 5 艘次、公務船 3 艘次在台海周邊活動。前一日為共機 1 架次、共艦 5 艘、公務船 4 艘。國軍以任務機、艦艇與岸置飛彈系統監控應處。",
+     "source": "國防部（經自由時報轉述）",
+     "tags": [
+      "MND",
+      "PLA",
+      "TAIWAN-STRAIT"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "geo",
+   "items": [
+    {
+     "severity": "high",
+     "title": "胡塞巡弋飛彈遭攔截後殘骸墜落利雅德，釀 2 死 24 傷",
+     "url": "https://saudigazette.com.sa/article/667238/saudi-arabia/houthi-missile-debris-kills-2-women-injures-24-in-riyadh",
+     "summary": "沙國民防總局表示，12/26 遭攔截的胡塞巡弋飛彈殘骸墜落首都，造成埃及籍與敘利亞籍女性各 1 人死亡、24 人受傷。胡塞稱目標是利雅德兩座發電廠與海米斯穆謝特的雷達站。據報這是首都自 10 月機場遇襲以來首次出現死亡的攻擊。",
+     "source": "Saudi Gazette",
+     "tags": [
+      "SAUDI-ARABIA",
+      "HOUTHI",
+      "MISSILE"
+     ]
+    },
+    {
+     "severity": "high",
+     "title": "後續｜烏克蘭稱首度只用國產飛彈攻擊俄國飛彈零件廠，澤倫斯基警告新年前恐有大規模空襲",
+     "url": "https://www.themoscowtimes.com/2026/12/27/ukraine-strikes-russian-arms-plant-using-domestic-missile-zelensky-says-a812622",
+     "summary": "澤倫斯基 12/27 稱，烏軍擊中布良斯克州卡拉切夫的 Elektrodetal 工廠，該廠生產伊斯坎德爾與匕首飛彈零件；損害程度未獲獨立查證。他並引述情報指俄方正囤積飛彈，可能在新年前幾天發動大規模攻擊。下一次 48 小時停火預定 12/31 至 1/2。",
+     "source": "The Moscow Times",
+     "tags": [
+      "UKRAINE",
+      "RUSSIA",
+      "MISSILE"
+     ]
+    },
+    {
+     "severity": "warning",
+     "title": "伊拉克親伊朗民兵威脅美國使館周邊後下令暫停行動，巴格達安全部隊進入最高戒備",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/27/kataib-hezbollah-orders-fighters-to-stand-down-as-mediation-efforts-under-way-after-us-embassy-threat/",
+     "summary": "真主黨旅先前宣稱以無人機攻擊科威特的美軍基地，並要求巴格達美國使館附近居民後撤 250 公尺，伊拉克隨即將全國安全部隊調至最高戒備。該組織 12/27 下令成員待命，等候斡旋結果。伊拉克代表團已赴德黑蘭，伊朗外長呼籲以對話降溫。",
+     "source": "The National",
+     "tags": [
+      "IRAN",
+      "US",
+      "DRONE",
+      "DIPLOMACY"
+     ]
+    },
+    {
+     "severity": "medium",
+     "title": "日本再指定 35 處機場與港口供自衛隊、海上保安廳使用",
+     "url": "https://www.japantimes.co.jp/news/2026/12/27/japan/japan-airports-ports-defense-use/",
+     "summary": "日本政府新增 18 座機場與 17 座港口，總數達 42 座機場、50 座港口，包括奄美、與論、對馬與壹岐等離島機場。政府將延長跑道、補強岸壁與聯外道路，平時供訓練使用，緊急時用於部署與民眾保護。此舉緊接 12/18 通過的新版國家安全保障戰略。",
+     "source": "The Japan Times",
+     "tags": [
+      "JAPAN",
+      "DEFENSE-BUDGET",
+      "COAST-GUARD"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eco",
+   "items": [
+    {
+     "severity": "warning",
+     "title": "中國 11 月工業利潤年增僅 4.9%，較 10 月的 20.1% 大幅放緩、創三個月低點",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/27/china-s-industrial-profit-growth-slows-to-3-month-low-in-november",
+     "summary": "中國國家統計局 12/27 公布，前 11 月工業利潤年增 14.8% 至 7.45 兆人民幣，低於前 10 月的 16%。AI 硬體需求帶動電子業利潤倍增，貢獻 10 個百分點；汽車業則衰退 28.5%。數據顯示內需依然疲弱，成長高度集中在電子業。",
+     "source": "中國國家統計局（經 Free Malaysia Today 轉述）",
+     "tags": [
+      "CHINA",
+      "AI",
+      "SUPPLY-CHAIN"
+     ]
+    },
+    {
+     "severity": "warning",
+     "title": "波灣股市 12/27 多數走低：沙國指數跌 0.66%，油輪遇襲與胡塞衝突壓抑買氣",
+     "url": "https://arabnews.com/business/closing-bell-saudi-main-index-slips-066-to-9765-3017937",
+     "summary": "沙國 TASI 指數跌 64.78 點收 9,765 點，166 檔下跌、92 檔上漲；科威特跌 0.2%、卡達跌 0.1%，阿曼逆勢漲 0.6%。市場擔憂朱拜勒外海油輪遇襲與沙國、胡塞交火。布蘭特原油近月合約 12/24 收 90.80 美元，週末休市，油價為搜尋所得近似值。",
+     "source": "Arab News",
+     "tags": [
+      "STOCK-MARKET",
+      "SAUDI-ARABIA",
+      "OIL",
+      "BRENT"
+     ]
+    },
+    {
+     "severity": "info",
+     "title": "台股封關週剩 4 個交易日，永豐投顧估區間 36,500 至 41,500 點、先看能否收復月線",
+     "url": "https://money.udn.com/money/story/5607/9964897",
+     "summary": "加權指數 12/24 收 38,040.02 點，仍低於約 38,930 點的月線，新台幣同日收 33.043 元。永豐投顧點出三大變數：美中科技戰、貿易休戰落實程度與日圓干預風險。美股標普 500 於 12/24 收 7,430.93 點，12/28 恢復交易；以上指數與匯率為搜尋所得近似值。",
+     "source": "經濟日報",
+     "tags": [
+      "TAIEX",
+      "STOCK-MARKET",
+      "TWD",
+      "US-CHINA"
+     ]
+    }
+   ]
+  }
+ ]
+}

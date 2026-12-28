@@ -1,0 +1,233 @@
+{
+  "date": "2026-12-29",
+  "focus": "美軍 F-35 空襲古巴哈瓦那軍事設施，川普警告勿報復；川普不簽也不否決晶片管制法案，元月初自動生效，台股跌破 38,000 點",
+  "sections": [
+    {
+      "id": "cyber",
+      "items": [
+        {
+          "severity": "high",
+          "title": "Systancia CyberElements 遠端存取閘道漏洞 CVE-2026-145722 遭在野利用，串連後可取得 root",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-145722",
+          "summary": "CVE 紀錄載明此漏洞已遭在野利用，遠端攻擊者可在中介伺服器執行任意指令，再串連 CVE-2026-145723 即可取得 root 權限。受影響的是 CyberElements Gate 8.9.1 以前與 Cleanroom 4.6.1 以前版本，原廠評為 CVSS 9.3。修補程式須從 Systancia 客戶入口網站下載；8.9.1 與 4.6.1 本身也要另外套用修補，不能只看版本號。",
+          "source": "CVE.org（Orange Cyberdefense）",
+          "tags": [
+            "CVE-2026-145722",
+            "EXPLOITED",
+            "RCE",
+            "PATCH"
+          ]
+        },
+        {
+          "severity": "high",
+          "title": "IT 服務管理平台 HaloPSA 爆「Halo2Shell」免登入漏洞，攻擊程式已公開",
+          "url": "https://www.huntress.com/blog/halo2shell-halopsa",
+          "summary": "研究人員 12/27 公開完整攻擊程式，免登入即可取得 HaloPSA 伺服器的 SYSTEM 權限，目前尚無 CVE 編號，完整受影響範圍也未公布。Halo 一度將代管平台全面下線，12/28 修補後恢復服務。自架用戶應先將伺服器離線，更新至穩定版 2.250.115 或測試版 2.264.9，並檢查是否出現名稱以 HALOPSA-OP- 開頭的 API 應用程式。",
+          "source": "Huntress",
+          "tags": [
+            "RCE",
+            "POC",
+            "PATCH",
+            "MSP"
+          ]
+        },
+        {
+          "severity": "high",
+          "title": "Forgejo Actions 漏洞 CVE-2026-159194（CVSS 9.9）可竊取儲存庫機密，Codeberg 上的專案已遭利用",
+          "url": "https://wz-it.com/en/blog/forgejo-actions-vulnerability-secrets-pull-request-target/",
+          "summary": "已登入的使用者可用基底分支無效的 pull request 執行自己的工作流程，讀取儲存庫機密；Forgejo 在 Codeberg 上的專案組織已被人利用此漏洞。啟用 Actions 的 15.0.15 以前與 16.0.0 至 17.0.4 版受影響，應更新至 15.0.15 或 17.0.5，16 版已停止支援。無法立即更新者，可在 app.ini 的 [actions] 區段設定 ENABLED=false。",
+          "source": "Forgejo（經 WZ-IT 轉述）",
+          "tags": [
+            "CVE-2026-159194",
+            "EXPLOITED",
+            "SUPPLY-CHAIN",
+            "PATCH"
+          ]
+        },
+        {
+          "severity": "warning",
+          "title": "Vodafone 英國系統遭入侵，近 2.5 萬名客戶受影響、部分銀行帳戶資料恐外洩",
+          "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+          "summary": "Vodafone 證實 12/22 發現系統遭未授權存取，受影響的英國客戶少於 25,000 人，並已將相關系統下線。可能外洩的資料包括聯絡方式、銀行帳號與部分支付卡資訊，不含 PIN 碼與密碼；入侵途徑及資料是否遭竊出尚未說明。此案無須安裝修補，客戶應留意帳戶異動與冒名釣魚，並從官網查證通知真偽。",
+          "source": "Vodafone（經 BleepingComputer 轉述）",
+          "tags": [
+            "DATA-BREACH",
+            "UK",
+            "FINANCE",
+            "PHISHING"
+          ]
+        },
+        {
+          "severity": "warning",
+          "title": "北韓 Lazarus 改寫 BLINDINGCAN 後門，可解密 Chrome 與 Edge 儲存的密碼",
+          "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+          "summary": "Gen Digital 分析 11 月一起日本 Windows 主機入侵案，發現全面重寫的 BLINDINGCAN，並在日本與菲律賓另兩台主機找到同系列載入器。攻擊者會啟動 Chrome 或 Edge 取出加密金鑰，再於瀏覽器外解密密碼與 Cookie。這是惡意程式而非可修補的單一漏洞，受影響版本範圍未公布，初始入侵途徑也不明；疑似受害者應隔離主機、重設密碼並撤銷登入工作階段。",
+          "source": "Gen Digital（經 The Hacker News 轉述）",
+          "tags": [
+            "LAZARUS",
+            "NORTH-KOREA",
+            "BACKDOOR",
+            "CREDENTIAL-THEFT"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "taiwan",
+      "items": [
+        {
+          "severity": "warning",
+          "title": "媒體披露川普稱台灣是中國一部分、晶片法案恐招致犯台，外交部駁「錯誤言論」",
+          "url": "https://udn.com/news/story/6656/9965962",
+          "summary": "美媒報導，白宮代川普傳給共和黨議員的訊息稱台灣是中國的一部分，並警告限制晶片出口可能引發第三次世界大戰、使中國犯台「不可避免」。外交部 12/28 回應，錯誤言論無助台美共同確保 AI 供應鏈領先地位，並重申台灣與中國互不隸屬。",
+          "source": "聯合新聞網",
+          "tags": [
+            "TAIWAN",
+            "TRUMP",
+            "US-CHINA",
+            "DIPLOMACY"
+          ]
+        },
+        {
+          "severity": "warning",
+          "title": "後續｜美國務院反對中國在台灣東部海域「執法」，批評是蓄意脅迫",
+          "url": "https://focustaiwan.tw/politics/202612280006",
+          "summary": "美國國務院發言人 12/27 表示，反對中國在台灣以東海域進行第二輪「海上執法行動」，批評北京蓄意脅迫、破壞區域穩定。中國官媒稱 12/23 至 12/26 共查核 205 艘船；台灣海巡署強調中國對該海域沒有主權或管轄權。",
+          "source": "Focus Taiwan",
+          "tags": [
+            "TAIWAN",
+            "CHINA",
+            "COAST-GUARD",
+            "SHIPPING"
+          ]
+        },
+        {
+          "severity": "medium",
+          "title": "海巡署將 52 艘多功能巡防艇改撥 6 個地區分署，因應中國灰色地帶施壓",
+          "url": "https://www.scmp.com/news/china/military/article/3378978/taiwan-overhauls-coastal-defence-counter-pla-grey-zone-strategy",
+          "summary": "《南華早報》報導，海巡署把 52 艘多功能巡防艇從艦隊分署移交 6 個地區分署，調整近岸防務部署，以因應解放軍的灰色地帶策略。海巡署也正與中科院合作，發展面對中國海上民兵船隻時使用的低致命性武器。",
+          "source": "South China Morning Post",
+          "tags": [
+            "TAIWAN",
+            "COAST-GUARD",
+            "PLA",
+            "CHINA"
+          ]
+        },
+        {
+          "severity": "info",
+          "title": "國防部：12/27 至 12/28 晨未偵獲共機，共艦 6 艘在台海周邊活動",
+          "url": "https://def.ltn.com.tw/article/breakingnews/5685447",
+          "summary": "自 12/27 上午 6 時至 12/28 上午 6 時，國防部偵獲共機 0 架次、共艦 6 艘次，因此也沒有共機越過海峽中線。國軍以任務機、艦艇與岸置飛彈系統監控應處。數字取自媒體轉載的國防部通報。",
+          "source": "國防部（經自由時報轉述）",
+          "tags": [
+            "TAIWAN-STRAIT",
+            "PLA",
+            "MND",
+            "ADIZ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo",
+      "items": [
+        {
+          "severity": "critical",
+          "title": "美軍空襲古巴哈瓦那軍事設施與海軍船廠，川普警告古巴勿報復",
+          "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba",
+          "summary": "川普 12/28 宣布對古巴發動「精準打擊」，目標是哈瓦那港的軍事設施與海軍船廠，稱要消除古巴的無人機與飛彈計畫；美方說由 F-35 執行，投下 32 枚精準導引炸彈。古巴國家主席狄亞士卡奈稱有 1 人受傷，指攻擊「有限但毫無正當理由」。中國與俄羅斯都譴責美方，川普則警告古巴若報復將遭更猛烈攻擊。",
+          "source": "Al Jazeera",
+          "tags": [
+            "US",
+            "TRUMP",
+            "DRONE",
+            "MISSILE"
+          ]
+        },
+        {
+          "severity": "high",
+          "title": "後續｜川普改口不簽也不否決晶片出口管制法案，元月初將自動生效",
+          "url": "https://www.cna.com.tw/news/aopl/202612280009.aspx",
+          "summary": "川普 12/27 表示不會簽署晶片出口管制法案，理由是沒有必要且會嚴重損害美中關係，但也不動用否決權，與他 12/24 承諾簽署的說法相反。法案將自動成為法律，中央社稱 2027/1/2 生效，另有媒體寫 1/1。中國外交部警告將「堅決反制」。",
+          "source": "中央社",
+          "tags": [
+            "US-CHINA",
+            "EXPORT-CONTROL",
+            "AI-CHIP",
+            "TRUMP"
+          ]
+        },
+        {
+          "severity": "warning",
+          "title": "伊朗拒絕美方直接談判提議，要求先解除制裁與海上封鎖",
+          "url": "https://jpost.com/middle-east/iran-news/article-919585",
+          "summary": "伊朗外交部發言人表示，除非美國解除制裁並結束海上封鎖，否則不會與華府談判；美方先前提議直接對話，但未納入這兩項議題。伊朗開出的條件還包括各戰線停火與解凍海外資產。",
+          "source": "The Jerusalem Post",
+          "tags": [
+            "IRAN",
+            "US-IRAN",
+            "DIPLOMACY",
+            "HORMUZ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eco",
+      "items": [
+        {
+          "severity": "warning",
+          "title": "台股 12/28 盤中一度重挫 831 點，終場跌 169.68 點收 37,870.34 點、失守 38,000 點",
+          "url": "https://goodinfo.tw/tw/ShowMarginChart.asp?STOCK_ID=%E5%8A%A0%E6%AC%8A%E6%8C%87%E6%95%B8&CHT_CAT=DATE&REINIT=46384.8165972222",
+          "summary": "封關週首日，加權指數盤中最低 37,208.29 點，終場跌 0.45% 收 37,870.34 點，台積電平盤收 2,120 元。美國晶片管制法案將自動生效的消息壓抑電子股，外資休假也使成交量萎縮。Yahoo Finance 無法連線，數字取自 Goodinfo 日統計。",
+          "source": "Goodinfo 台灣股市資訊網",
+          "tags": [
+            "TAIEX",
+            "STOCK-MARKET",
+            "TSMC",
+            "AI-CHIP"
+          ]
+        },
+        {
+          "severity": "warning",
+          "title": "美股 12/28 盤中走低：古巴空襲與晶片管制夾擊，那指跌約 0.8%",
+          "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
+          "summary": "美股年終週首日由晶片股領跌，截稿前盤中標普 500 跌約 0.5%、那斯達克跌約 0.8%、道瓊跌約 0.3%，Nvidia 一度跌約 2%。前一交易日 12/24 標普收 7,430.93 點、那指收 25,187.15 點。以上盤中數字為搜尋所得近似值，非收盤價。",
+          "source": "CNBC",
+          "tags": [
+            "SP500",
+            "NASDAQ",
+            "STOCK-MARKET",
+            "SEMICONDUCTOR"
+          ]
+        },
+        {
+          "severity": "info",
+          "title": "布蘭特原油 12/28 在 91 美元附近整理，美伊對話期待抵銷油輪遇襲風險",
+          "url": "https://easternherald.com/market/oil-prices-today-brent-90-us-iran-talks-hormuz-attacks/",
+          "summary": "布蘭特原油 12/28 早盤報約 90.67 美元，西德州原油約 81.35 美元，與 12/24 布蘭特收盤價 90.80 美元相近。市場一面期待美伊對話，一面擔心荷姆茲海峽周邊油輪再遭攻擊。報價為搜尋所得近似值，各媒體因合約月份與時間不同略有出入。",
+          "source": "The Eastern Herald",
+          "tags": [
+            "BRENT",
+            "OIL",
+            "HORMUZ",
+            "ENERGY"
+          ]
+        },
+        {
+          "severity": "info",
+          "title": "新台幣 12/28 升 1.2 分收 33.031 元、連三升，成交量為今年次低",
+          "url": "https://www.cna.com.tw/news/afe/202612280236.aspx",
+          "summary": "新台幣兌美元 12/28 收 33.031 元，升值 1.2 分，連續第三個交易日走升，盤中最低曾到 33.091 元。外資陸續休年假，台北及元太外匯市場總成交金額僅 13.875 億美元。",
+          "source": "中央社",
+          "tags": [
+            "TWD",
+            "FOREX",
+            "TAIWAN"
+          ]
+        }
+      ]
+    }
+  ]
+}

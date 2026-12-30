@@ -1,0 +1,233 @@
+{
+ "date": "2026-12-31",
+ "focus": "HaloPSA 漏洞 Halo2Shell 遭在野利用，自架用戶應先離線再更新；俄烏新年停火前互相猛攻並各換俘 350 人",
+ "sections": [
+  {
+   "id": "cyber",
+   "items": [
+    {
+     "severity": "critical",
+     "title": "後續｜HaloPSA「Halo2Shell」漏洞遭在野利用，自架用戶應先離線、更新並清查入侵跡象",
+     "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+     "summary": "漏洞編號 CVE-2026-160777，免登入即可遠端執行程式碼並取得 SYSTEM 權限，公開約一天後就出現攻擊。受影響的是 2.250.115 之前的穩定版，以及 2.251.0 起、2.264.9 之前的測試版，更新至這兩個版本即可修補。雲端版已由原廠在 12/28 修補；自架用戶應先讓主機離線再更新，並依原廠公布的入侵指標檢查是否已遭入侵。",
+     "source": "Halo、VulnCheck（經 SecurityWeek 轉述）",
+     "tags": [
+      "CVE-2026-160777",
+      "EXPLOITED",
+      "RCE",
+      "MSP"
+     ]
+    },
+    {
+     "severity": "high",
+     "title": "後續｜CISA 12/30 將 Trellix HX 與 PaperCut 漏洞列入 KEV，Trellix 限 1/2 前修補",
+     "url": "https://www.ipcrime.com/2026/12/30/cisa-kev-2026-12-30-8-exploited-vulnerabilities/",
+     "summary": "據彙整報導，CISA 12/30 新增 8 個 KEV 條目，包括可互相串連的 Trellix HX 漏洞 CVE-2026-13403、CVE-2026-107105、CVE-2026-107101，以及 4 個 PaperCut 漏洞。Trellix HX Console 10.0.5 與更早版本均受影響，原廠已提供修補程式與安全內容更新，連網設備會自動部署，管理者仍應逐台確認。PaperCut NG/MF 應更新至 26.0.8 或 25.0.15。（CISA 網站本次無法直接連線，條目取自二手報導）",
+     "source": "CISA（經 ipcrime.com 轉述）",
+     "tags": [
+      "CISA-KEV",
+      "EXPLOITED",
+      "PAPERCUT",
+      "CVE-2026-13403"
+     ]
+    },
+    {
+     "severity": "high",
+     "title": "字節跳動 UI-TARS 的 MCP 伺服器漏洞遭利用，CVSS 10 分且 npm 上仍無修補版",
+     "url": "https://pluto.security/blog/cvss-10-in-bytedance/",
+     "summary": "CVE-2026-81735 源於 MCP 伺服器對所有網路介面開放又不驗證身分，連得到連接埠的人就能執行指令。受影響套件為 mcp-http-server 1.2.0 至 1.2.4，以及 @agent-infra 的 mcp-server-commands、mcp-server-filesystem 1.2.0 至 1.2.29。npm 沒有修補版，專案也已封存；使用者應改用 stdio 模式、移除套件，或從已修正的原始碼自行建置。",
+     "source": "Pluto Security",
+     "tags": [
+      "CVE-2026-81735",
+      "EXPLOITED",
+      "RCE",
+      "AI-AGENT"
+     ]
+    },
+    {
+     "severity": "high",
+     "title": "CISA 12/29 新增 4 個 KEV 漏洞：GLPI、CAREL 樓宇控制與 W3C 遭駭所用的 Nu.Validator",
+     "url": "https://securityonline.info/cisa-kev-flaws-glpi-carel-boss/",
+     "summary": "Nu.Validator 的 CVE-2026-161211（CVSS 9.8）可免登入執行指令，26.12.22 版已修補，W3C 就是因此遭入侵。CAREL boss 的 CVE-2026-149358 是內建帳號密碼可被推測，攻擊者能更改空調設定，應更新至 Service Pack 1.15.0。GLPI 方面，genericobject 外掛的 CVE-2026-52728 建議升級至 2.14.16，舊漏洞 CVE-2020-15175 則在 GLPI 9.5.2 修復。",
+     "source": "CISA（經 SecurityOnline 轉述）",
+     "tags": [
+      "CISA-KEV",
+      "EXPLOITED",
+      "CVE-2026-161211",
+      "ICS"
+     ]
+    },
+    {
+     "severity": "high",
+     "title": "美國懷俄明州因網攻宣布緊急狀態，為 12 月第四個州，部分個資遭竊",
+     "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+     "summary": "懷俄明州長 12/28 宣布緊急狀態，並動用國民兵協助應變；該州本月發生四起資安事件，部分州府員工與民眾個資外洩，人數尚未公布。馬里蘭、密蘇里與堪薩斯州先前已因類似攻擊發布緊急命令，官員稱攻擊者使用 AI 工具，鎖定各州的網頁應用程式。目前未公布單一漏洞或修補資訊，也未指明攻擊者身分，CISA 正協助調查。",
+     "source": "SecurityWeek",
+     "tags": [
+      "DATA-BREACH",
+      "GOVERNMENT",
+      "AI",
+      "US"
+     ]
+    },
+    {
+     "severity": "warning",
+     "title": "後續｜Citrix NetScaler 舊漏洞遭大規模掃描，攻擊者 8 秒內取得 94 台設備的登入工作階段",
+     "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+     "summary": "SOCRadar 指出，攻擊者 12/24 掃描 9,337 個 NetScaler 端點，其中 98 個仍有 CVE-2026-19490 驗證繞過漏洞，94 個交出有效的工作階段 Cookie。受影響的是設為 Gateway 或 AAA 虛擬伺服器的設備，Citrix 8 月已釋出修補，14.1 版應升至 14.1-73.32、13.1 版應升至 13.1-63.21 以上。12.1 與 13.0 已停止支援；更新後還要清查並終止可疑的工作階段。",
+     "source": "SOCRadar（經 The Hacker News 轉述）",
+     "tags": [
+      "CITRIX",
+      "NETSCALER",
+      "AUTH-BYPASS",
+      "EXPLOITED"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "taiwan",
+   "items": [
+    {
+     "severity": "warning",
+     "title": "五角大廈《2026 中國軍力報告》：對台可能動武方針未變，去年共機擾台約 3,800 架次",
+     "url": "https://www.cna.com.tw/news/aipl/202612300039.aspx",
+     "summary": "美國國防部 12/29 公布報告，指中國沒有跡象要大幅改變可能對台動武的方針，並持續完善聯合火力打擊、封鎖與登島等選項。2025 年進入台灣防空識別區的共機約 3,800 架次，比前一年增加 22%。今年的報告未再重申「2027 年底前具備攻台能力」的判斷，提及台灣的次數也從去年的 243 次降至 88 次。",
+     "source": "美國國防部（經中央社轉述）",
+     "tags": [
+      "PLA",
+      "TAIWAN",
+      "ADIZ",
+      "US"
+     ]
+    },
+    {
+     "severity": "info",
+     "title": "國防部：12/29 至 12/30 晨偵獲共機 5 架次、4 架次越中線，另有 1 顆空飄氣球",
+     "url": "https://news.pchome.com.tw/politics/mna/20261230/index-79859300001514230001.html",
+     "summary": "國防部公布，12/29 上午 6 時至 12/30 上午 6 時偵獲共機 5 架次、共艦 5 艘、公務船 1 艘，其中 4 架次逾越中線，進入北部及西南空域。另有 1 顆空飄氣球於 12/29 下午 6 時 45 分在台中西南 128 浬處越過中線。共機數比前一日的 7 架次略減。",
+     "source": "國防部（經 PChome 新聞轉述）",
+     "tags": [
+      "PLA",
+      "MND",
+      "MEDIAN-LINE",
+      "BALLOON"
+     ]
+    },
+    {
+     "severity": "medium",
+     "title": "後續｜國台辦為台灣東部海域「專項執法」辯護，並批民進黨對日菲劃界談判妥協",
+     "url": "https://www.ettoday.net/news/20261230/3297011.htm",
+     "summary": "國台辦發言人朱鳳蓮 12/30 在例行記者會上，稱中國交通運輸部 12/23 至 12/26 在台灣以東海域的執法與救助演練是捍衛海洋權益的正當之舉。她把行動與日本、菲律賓啟動該海域的劃界談判相連結，並批評民進黨向外部勢力妥協。民進黨政府先前批評中方此舉是擴張主義。",
+     "source": "ETtoday",
+     "tags": [
+      "CHINA",
+      "TAIWAN",
+      "CROSS-STRAIT",
+      "COAST-GUARD"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "geo",
+   "items": [
+    {
+     "severity": "high",
+     "title": "俄烏新年停火前互相猛攻，同日各釋放 350 名戰俘",
+     "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground",
+     "summary": "澤倫斯基稱，俄軍 12/30 以逾 50 枚飛彈與約 350 架無人機攻擊烏克蘭，造成至少 1 人死亡、多地停電，數百名礦工受困地下。俄方則稱庫斯克州利戈夫遭烏克蘭無人機攻擊，至少 10 人死亡。雙方同日各釋放 350 名戰俘，由美國斡旋的 48 小時新年停火預定隨後生效。",
+     "source": "Al Jazeera",
+     "tags": [
+      "RUSSIA",
+      "UKRAINE",
+      "CEASEFIRE",
+      "MISSILE"
+     ]
+    },
+    {
+     "severity": "high",
+     "title": "後續｜古巴與美國斷交並要求美國外交官離境，暫停接收遣返班機",
+     "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks",
+     "summary": "美軍空襲哈瓦那後，古巴 12/28 宣布與美國斷絕外交關係，限期美國外交官離境，並暫停接收從美國遣返古巴人的班機。古巴警告若再遭攻擊將強力回應，總統狄亞士卡內否認美方所稱的無人機威脅。川普其後表示，國務卿盧比歐已向古巴轉達美方條件，內容尚未公開。",
+     "source": "Al Jazeera",
+     "tags": [
+      "US",
+      "DIPLOMACY",
+      "TRUMP"
+     ]
+    },
+    {
+     "severity": "high",
+     "title": "後續｜伊朗稱又有油輪在荷姆茲爆炸起火，重申條件未滿足前不與美國談判",
+     "url": "https://aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages",
+     "summary": "伊朗革命衛隊 12/30 稱有油輪在荷姆茲海峽一帶爆炸起火，各家媒體引述的數量從 2 艘到 5 艘不等，尚未獲獨立證實。伊朗要求先解除制裁與海上封鎖、各戰線停火，否則不與美國直接談判。川普則稱伊朗「急著」達成協議。",
+     "source": "Al Jazeera",
+     "tags": [
+      "IRAN",
+      "HORMUZ",
+      "SHIPPING",
+      "IRGC"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eco",
+   "items": [
+    {
+     "severity": "warning",
+     "title": "聯準會 12 月會議紀錄：幾乎所有官員認為仍須升息，多數認為降通膨進展停滯",
+     "url": "https://jbiznews.com/fed-minutes-more-rate-hikes-december-meeting/",
+     "summary": "12/30 公布的會議紀錄顯示，官員一致支持 12 月升息 1 碼至 4.00% 至 4.25%，並認為若經濟走勢符合預期，後續還要再升。利率預測中，9 人預期 2027 年再升 2 次、8 人預期升 3 次，少數人認為必要時單次可升超過 1 碼。市場在紀錄公布前估計，1 月 26 至 27 日會議升息 1 碼的機率約 85%。",
+     "source": "聯準會（經 JBizNews 轉述）",
+     "tags": [
+      "FED",
+      "RATE-HIKE",
+      "INFLATION",
+      "US"
+     ]
+    },
+    {
+     "severity": "info",
+     "title": "台股 12/30 漲 301.47 點收 39,075.91 點、站回 39,000 點，新台幣終止連四升",
+     "url": "https://www.bastillepost.com/hongkong/article/17492587-%E5%8F%B0%E8%82%A1%E5%B0%BE%E5%B8%82%E6%8A%BD%E9%AB%98-%E5%85%A8%E6%97%A5%E6%94%B6%E6%BC%B2301%E9%BB%9E%E6%88%960-78",
+     "summary": "加權指數上漲 0.78%，成交值約 4,584 億元；盤中一度跌至 38,373 點附近，尾盤靠台積電拉抬翻紅，外資賣超約 164 億元。新台幣兌美元貶 2.5 分，收 33.05 元。12/31 為今年最後交易日。（指數與匯率取自媒體收盤報導）",
+     "source": "巴士的報",
+     "tags": [
+      "TAIEX",
+      "TWD",
+      "STOCK-MARKET",
+      "TSMC"
+     ]
+    },
+    {
+     "severity": "info",
+     "title": "布蘭特原油 12/30 盤中跌約 2% 至 87 美元附近，美國原油庫存意外大增",
+     "url": "https://www.thenationalnews.com/business/energy/2026/12/30/oil-prices-drop-more-than-1-as-us-inventories-increase/",
+     "summary": "美國石油協會數據顯示，截至 12/25 當週原油庫存增加約 850 萬桶，市場原本預期減少。12/30 到期的 2 月期貨盤中多在 87 至 88.6 美元之間，庫存增加與 2027 年供應過剩的預期，蓋過了荷姆茲油輪遇襲的風險。（取自多家媒體的盤中近似值，非收盤價）",
+     "source": "The National",
+     "tags": [
+      "BRENT",
+      "OIL",
+      "ENERGY",
+      "HORMUZ"
+     ]
+    },
+    {
+     "severity": "info",
+     "title": "美股 12/30 早盤續跌：標普 500 跌約 0.4%、那指跌約 0.5%",
+     "url": "https://www.local10.com/business/2026/12/30/us-stocks-and-treasurys-mixed-ahead-of-the-release-of-fed-minutes/",
+     "summary": "標普 500 前一日跌 0.34% 收 7,393.40 點，那斯達克跌 0.61% 收 24,936.33 點。12/30 在聯準會紀錄公布前，年底交投清淡，兩大指數早盤續跌，10 年期美債殖利率升至約 5.07%。（12/30 為盤中近似值，非收盤價）",
+     "source": "AP（經 WPLG Local 10 轉載）",
+     "tags": [
+      "SP500",
+      "NASDAQ",
+      "STOCK-MARKET",
+      "TREASURY-YIELD"
+     ]
+    }
+   ]
+  }
+ ]
+}

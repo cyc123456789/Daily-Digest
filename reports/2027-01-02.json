@@ -1,0 +1,243 @@
+{
+  "date": "2027-01-02",
+  "focus": "VMware vCenter 漏洞遭在野利用，CISA 限 1/2 前修補；美國晶片管制法生效，北京誓言反制",
+  "sections": [
+    {
+      "id": "cyber",
+      "items": [
+        {
+          "severity": "critical",
+          "title": "VMware vCenter 漏洞 CVE-2026-149566 遭在野利用，兩個月內第三個，CISA 限 1/2 前修補",
+          "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+          "summary": "CISA 12/30 將此漏洞列入 KEV，攻擊者取得管理權限後，可經 sendmail 流程注入系統指令（CVSS 7.2）。受影響的是 vCenter 9.1.x、9.0.x 與 8.0，應分別更新至 9.1.2.0100、9.0.2.0400 與 8.0 U3n；據報沒有替代的緩解措施。11 月已更新到 8.0 U3m 或 9.1.2 的系統仍須再更新。",
+          "source": "CISA、Broadcom（經 SecurityWeek 等轉述）",
+          "tags": [
+            "VMWARE",
+            "CVE-2026-149566",
+            "EXPLOITED",
+            "CISA-KEV"
+          ]
+        },
+        {
+          "severity": "high",
+          "title": "Foxit 管理主控台遭入侵，客戶的 Entra ID 密鑰被竊並用來登入，須自行刪除",
+          "url": "https://techobserver.in/news/cybersecurity/foxit-admin-console-breach-microsoft-entra-secrets-331044/",
+          "summary": "Foxit 12/31 公布，攻擊者利用 Admin Console 的跨租戶授權漏洞，取得客戶的 SAML 單一登入設定與部分 Entra ID 目錄同步密鑰，最早的異常活動可追溯至 11/24。Huntress 觀察到同一 IP 在約 16 分鐘內，對 100 個租戶的 Foxit 應用程式嘗試登入，部分成功。原廠已部署緊急修補，但無法撤銷外流的密鑰；管理者應在 Entra 刪除所有 Foxit 目錄同步密鑰，並檢查登入紀錄。",
+          "source": "Foxit、Huntress（經 TechObserver 等轉述）",
+          "tags": [
+            "DATA-BREACH",
+            "CREDENTIAL-THEFT",
+            "MICROSOFT",
+            "CLOUD"
+          ]
+        },
+        {
+          "severity": "high",
+          "title": "後續｜CISA 12/31 將 HaloPSA 漏洞 Halo2Shell 列入 KEV，限 1/3 前修補",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+          "summary": "CVE-2026-160777 可讓攻擊者免登入存取工單匯入功能，並以資料庫帳號執行 SQL 指令。受影響的是 2.250.115 之前的穩定版與 2.264.9 之前的測試版，更新至這兩版即可修補。原廠代管的環境已修補，自架用戶應立即更新並清查入侵跡象。（CISA 網站無法直接連線，內容取自搜尋結果）",
+          "source": "CISA",
+          "tags": [
+            "CVE-2026-160777",
+            "EXPLOITED",
+            "CISA-KEV",
+            "MSP"
+          ]
+        },
+        {
+          "severity": "high",
+          "title": "ZeroTier 疑遭零日漏洞入侵，籲用戶重建虛擬網路並遷移所有裝置",
+          "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+          "summary": "入侵發生在 12/18 至 12/22，攻擊者經由舊版管理平台 Legacy Central 進入內部系統與資料庫，並接觸到部分帳務資料。該漏洞已修補，但 ZeroTier 代管的控制器金鑰可能曾被存取，官方表示目前沒有證據、也無法確認。用戶應重建網路、遷移裝置，並重新設定多因素驗證。",
+          "source": "ZeroTier（經 The Hacker News 轉述）",
+          "tags": [
+            "DATA-BREACH",
+            "ZERO-DAY",
+            "CLOUD",
+            "VPN"
+          ]
+        },
+        {
+          "severity": "high",
+          "title": "Linux 核心函式庫 glibc 漏洞 CVE-2026-136270 可讓本機使用者取得 root，技術細節已公開",
+          "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+          "summary": "這個 CVSS 7.8 的漏洞與 OUTPUT_CHARSET 字元集處理有關，影響 glibc 2.2 至 2.44，涵蓋多數主要 Linux 發行版。glibc 2.45 已修復，修補也已移植到仍受支援的舊分支。攻擊者須先有本機帳號，多人共用的主機應優先透過發行版套件更新。",
+          "source": "Wakefield",
+          "tags": [
+            "CVE-2026-136270",
+            "LINUX",
+            "PRIVILEGE-ESCALATION",
+            "PATCH"
+          ]
+        },
+        {
+          "severity": "warning",
+          "title": "後續｜維吉尼亞州因網攻宣布緊急狀態，為 12 月第五個州，動用國民兵協防",
+          "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+          "summary": "州長 Spanberger 12/31 簽署行政命令，啟動國民兵並授權最多 1,200 萬美元應變經費，BleepingComputer 報導效期為 45 天。近幾週有四個機關的八套系統及一家外部廠商遭鎖定，耶誕期間又有兩個機關受影響。目前未公布攻擊者身分，也沒有可供外界修補的單一漏洞或版本資訊。",
+          "source": "BleepingComputer",
+          "tags": [
+            "GOVERNMENT",
+            "AI",
+            "US"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "taiwan",
+      "items": [
+        {
+          "severity": "warning",
+          "title": "習近平新年賀詞籲更多台灣人投入「統一」，語氣較去年緩和、未提時間表",
+          "url": "https://www.pbs.org/newshour/world/xi-calls-on-more-people-in-taiwan-to-join-reunification-cause-in-new-year-message",
+          "summary": "習近平在 12/31 的電視談話中呼籲更多台灣民眾參與「統一」，但沒有說明時程或做法。去年他稱統一「不可阻擋」，今年用詞較軟，同時仍要求建設世界一流軍隊。",
+          "source": "AP（經 PBS 轉載）",
+          "tags": [
+            "CHINA",
+            "TAIWAN",
+            "CROSS-STRAIT"
+          ]
+        },
+        {
+          "severity": "warning",
+          "title": "中國海警連四個月宣稱在台灣東部海域「常態執法」，海巡署派艦全程監控",
+          "url": "https://www.cna.com.tw/news/asoc/202612300308.aspx",
+          "summary": "中國海警局 12/30 宣稱三門艦編隊在台灣東部海域執法巡查，海巡署派桃園艦、台東艦等監控。這是 9 月以來第四度在月底發布類似訊息。海巡署重申中國對該海域沒有管轄權，並籲商船與漁船不必理會對方廣播。",
+          "source": "中央社",
+          "tags": [
+            "CHINA",
+            "COAST-GUARD",
+            "TAIWAN"
+          ]
+        },
+        {
+          "severity": "medium",
+          "title": "賴清德新年談話：願在對等尊嚴下與中國交流，重申兩岸互不隸屬",
+          "url": "https://www.cna.com.tw/news/aipl/202701010034.aspx",
+          "summary": "賴清德 1/1 以「以實力守護和平、以繁榮照顧人民」為主軸，提出六大國家發展方向，並稱兩岸都有責任維持和平現狀。國民黨則呼籲回到九二共識，並批評談話中只提到兩次「中華民國」。",
+          "source": "中央社",
+          "tags": [
+            "TAIWAN",
+            "CHINA",
+            "CROSS-STRAIT",
+            "DIPLOMACY"
+          ]
+        },
+        {
+          "severity": "info",
+          "title": "國防部：12/31 至 1/1 晨未偵獲共機，共艦 5 艘，另有 1 顆空飄氣球越過中線",
+          "url": "https://def.ltn.com.tw/article/breakingnews/5689555",
+          "summary": "國防部統計至 1/1 上午 6 時，共機 0 架次、無越中線，共艦 5 艘在台海周邊活動。一顆中國空飄氣球 12/31 下午在基隆西南 85 浬處越過海峽中線，高度 3.2 萬呎，約兩小時後消失。前一日為共機 1 架次、共艦 7 艘、公務船 5 艘。",
+          "source": "國防部（經自由時報等轉述）",
+          "tags": [
+            "PLA",
+            "MND",
+            "TAIWAN-STRAIT",
+            "BALLOON"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo",
+      "items": [
+        {
+          "severity": "high",
+          "title": "後續｜美國晶片出口管制法案未經川普簽署生效，北京誓言反制但未公布具體措施",
+          "url": "https://newtalk.tw/news/view/2027-01-01/1079833",
+          "summary": "《出口管制現代化法》把先進 AI 晶片對中禁令寫入法律，也限制製造設備的出口與維修，單次違規罰款上限提高至約 120 萬美元。多數媒體稱 1/1 生效，彭博則報導為 1/2。外界關注稀土：中國暫停實施的稀土管制，暫停期將在 1/10 屆滿。",
+          "source": "Newtalk（綜合彭博等報導）",
+          "tags": [
+            "US-CHINA",
+            "EXPORT-CONTROL",
+            "AI-CHIP",
+            "RARE-EARTH"
+          ]
+        },
+        {
+          "severity": "high",
+          "title": "後續｜伊朗元旦凌晨傳不明爆炸，美伊均否認軍事行動；川普稱「沒有迫在眉睫」的攻擊",
+          "url": "https://www.euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving",
+          "summary": "伊朗南部與中部居民 1/1 回報爆炸聲，美軍中央司令部否認發動空襲。川普指責伊朗「不守規矩」，但不願透露是否有攻擊計畫。伊朗軍方另稱兩晚內有 13 艘船在荷姆茲以東觸雷，路透無法查證。",
+          "source": "Euronews",
+          "tags": [
+            "IRAN",
+            "US",
+            "HORMUZ",
+            "TRUMP"
+          ]
+        },
+        {
+          "severity": "warning",
+          "title": "後續｜俄烏新年停火大致維持，雙方互控違規，烏方稱 6 名平民喪生",
+          "url": "https://www.rte.ie/news/2027/0101/1604451-ukraine-russia/",
+          "summary": "為期兩天的停火自 12/31 開始，是美國斡旋的三次節日停火中的第二次。俄方指控烏方違規 4,007 次，烏軍則稱俄方違規造成 6 名平民喪生、15 人受傷。第三次停火訂於 1/6 至 1/8，雙方並計畫在 1/7 前後再各換俘 500 人。",
+          "source": "RTÉ（數據另參考 CNN、Al Arabiya）",
+          "tags": [
+            "RUSSIA",
+            "UKRAINE",
+            "CEASEFIRE",
+            "DIPLOMACY"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eco",
+      "items": [
+        {
+          "severity": "warning",
+          "title": "布蘭特原油 12/31 大漲 7.1% 收 90.33 美元，全年漲約 48%、為五年最大",
+          "url": "https://energynow.com/2027/01/oil-enters-2027-after-massive-year-end-rally-wti-gains-41-and-brent-48-in-2026/",
+          "summary": "市場傳出美國可能再度攻擊伊朗，帶動 3 月期貨單日上漲 6.01 美元。布蘭特全年漲幅約 48%，西德州原油約 41%，都是 2021 年以來最大。（報價取自二手報導，為近似值）",
+          "source": "EnergyNow",
+          "tags": [
+            "OIL",
+            "BRENT",
+            "ENERGY",
+            "IRAN"
+          ]
+        },
+        {
+          "severity": "warning",
+          "title": "川普對精煉銅進口課 15% 關稅，1/1 生效，紐約銅價單日大漲約 10%",
+          "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us",
+          "summary": "關稅涵蓋陰極銅、線錠與未加工合金，銅礦砂、精礦與廢銅除外，2028 年起稅率升至 30%。與美國達成協議的夥伴可望暫緩或調整。紐約銅期貨 12/31 收在每磅約 6.04 美元。",
+          "source": "Al Jazeera",
+          "tags": [
+            "COPPER",
+            "TARIFF",
+            "TRUMP"
+          ]
+        },
+        {
+          "severity": "info",
+          "title": "台股封關跌 240.64 點收 38,835.27 點，全年大漲 34%；新台幣封關價創 23 年新低",
+          "url": "https://www.cna.com.tw/news/afe/202612310252.aspx",
+          "summary": "加權指數 2026 年上漲 9,871.67 點，外資全年卻賣超約 3.5 兆元。新台幣 12/31 貶 3.8 分收 33.088 元兌 1 美元，全年貶值 1.65 元、約 4.99%。（數字取自媒體報導）",
+          "source": "中央社（指數另參考證交所統計）",
+          "tags": [
+            "TAIEX",
+            "TWD",
+            "STOCK-MARKET",
+            "FOREX"
+          ]
+        },
+        {
+          "severity": "info",
+          "title": "美股年末連四跌：標普 500 跌 0.90% 收 7,265.61 點，全年仍漲約 6%",
+          "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-thursday-12-31-2026/",
+          "summary": "那斯達克 12/31 跌 0.96% 收 24,493.17 點，道瓊跌 0.88% 收 49,520.78 點。油價與公債殖利率走高壓抑買氣，10 年期殖利率約 5.17%。標普 500 連續第四個月下跌，全年漲幅為 2022 年以來最弱。",
+          "source": "AP（經 WTOP 轉載）",
+          "tags": [
+            "STOCK-MARKET",
+            "SP500",
+            "NASDAQ",
+            "TREASURY-YIELD"
+          ]
+        }
+      ]
+    }
+  ]
+}
